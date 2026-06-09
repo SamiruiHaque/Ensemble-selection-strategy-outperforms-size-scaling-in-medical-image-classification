@@ -1,0 +1,7199 @@
+[
+  {
+    "performance": {
+      "accuracy": 0.6775,
+      "f1_macro": 0.4995374476779476,
+      "precision_macro": 0.48622872746859064,
+      "recall_macro": 0.5211350207249316,
+      "auc_roc": 0.8679838047349471
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "step": 1,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.7075,
+      "f1_macro": 0.5670082403191772,
+      "precision_macro": 0.72208904970099,
+      "recall_macro": 0.5527915454037686,
+      "auc_roc": 0.8934899685848533
+    },
+    "diversity": {
+      "disagreement": 0.27,
+      "q_statistic": 0.8476950274239609,
+      "kl_divergence": 0.29184380173683167,
+      "double_fault": 0.2225,
+      "cka": 0.4039571285247803
+    },
+    "n_models": 2,
+    "method": "average",
+    "step": 2,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.705,
+      "f1_macro": 0.5603051097311406,
+      "precision_macro": 0.7176137723195519,
+      "recall_macro": 0.5461375194755564,
+      "auc_roc": 0.8939878078874586
+    },
+    "diversity": {
+      "disagreement": 0.3475,
+      "q_statistic": 0.8752900672453707,
+      "kl_divergence": 0.2354235202074051,
+      "double_fault": 0.2325,
+      "cka": 0.5471237997213999
+    },
+    "n_models": 3,
+    "method": "average",
+    "step": 3,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.7025,
+      "f1_macro": 0.5651828931694703,
+      "precision_macro": 0.7216677950801174,
+      "recall_macro": 0.5456501161184114,
+      "auc_roc": 0.8924860343589686
+    },
+    "diversity": {
+      "disagreement": 0.3675,
+      "q_statistic": 0.8955730621263399,
+      "kl_divergence": 0.19331274926662445,
+      "double_fault": 0.2429166666666667,
+      "cka": 0.6424962282180786
+    },
+    "n_models": 4,
+    "method": "average",
+    "step": 4,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.7025,
+      "f1_macro": 0.5656332621112312,
+      "precision_macro": 0.7235078911639239,
+      "recall_macro": 0.5469318282035454,
+      "auc_roc": 0.8926002405818242
+    },
+    "diversity": {
+      "disagreement": 0.395,
+      "q_statistic": 0.9049903690261398,
+      "kl_divergence": 0.17514069378376007,
+      "double_fault": 0.25025,
+      "cka": 0.6995850503444672
+    },
+    "n_models": 5,
+    "method": "average",
+    "step": 5,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.695,
+      "f1_macro": 0.5520845804064545,
+      "precision_macro": 0.7239012630561927,
+      "recall_macro": 0.5324787606196902,
+      "auc_roc": 0.8940499041942498
+    },
+    "diversity": {
+      "disagreement": 0.43,
+      "q_statistic": 0.9003091666604269,
+      "kl_divergence": 0.18544967472553253,
+      "double_fault": 0.25016666666666665,
+      "cka": 0.7262000441551208
+    },
+    "n_models": 6,
+    "method": "average",
+    "step": 6,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.7,
+      "f1_macro": 0.5406251938372864,
+      "precision_macro": 0.7113157113157114,
+      "recall_macro": 0.5267169356498222,
+      "auc_roc": 0.8919440157321455
+    },
+    "diversity": {
+      "disagreement": 0.4875,
+      "q_statistic": 0.8721569957853381,
+      "kl_divergence": 0.225856751203537,
+      "double_fault": 0.2464285714285714,
+      "cka": 0.7341976676668439
+    },
+    "n_models": 7,
+    "method": "average",
+    "step": 7,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.7025,
+      "f1_macro": 0.5475137187286374,
+      "precision_macro": 0.7356249094963654,
+      "recall_macro": 0.5320892494929007,
+      "auc_roc": 0.8913924503731426
+    },
+    "diversity": {
+      "disagreement": 0.49,
+      "q_statistic": 0.8807726328233271,
+      "kl_divergence": 0.22032380104064941,
+      "double_fault": 0.2505357142857143,
+      "cka": 0.756534534905638
+    },
+    "n_models": 8,
+    "method": "average",
+    "step": 8,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.7,
+      "f1_macro": 0.5349586468713985,
+      "precision_macro": 0.719774536441203,
+      "recall_macro": 0.5245430226063439,
+      "auc_roc": 0.8907039139623982
+    },
+    "diversity": {
+      "disagreement": 0.515,
+      "q_statistic": 0.8760190641713078,
+      "kl_divergence": 0.23239800333976746,
+      "double_fault": 0.25548611111111114,
+      "cka": 0.7536221510834165
+    },
+    "n_models": 9,
+    "method": "average",
+    "step": 9,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.695,
+      "f1_macro": 0.53679909956553,
+      "precision_macro": 0.7064207380809574,
+      "recall_macro": 0.5251853485022194,
+      "auc_roc": 0.8905432684797768
+    },
+    "diversity": {
+      "disagreement": 0.52,
+      "q_statistic": 0.8823228046191103,
+      "kl_divergence": 0.21954457461833954,
+      "double_fault": 0.2566111111111111,
+      "cka": 0.7689960261185964
+    },
+    "n_models": 10,
+    "method": "average",
+    "step": 10,
+    "dataset": "retinamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.4882354070660523,
+      "precision_macro": 0.6762150816099283,
+      "recall_macro": 0.49852632507275774,
+      "auc_roc": 0.8838742415376629
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.64,
+      "f1_macro": 0.4075751582018265,
+      "precision_macro": 0.43745108111894637,
+      "recall_macro": 0.4370946879501426,
+      "auc_roc": 0.855230360180208
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.655,
+      "f1_macro": 0.5197754651924048,
+      "precision_macro": 0.6233238418556558,
+      "recall_macro": 0.49872945880001185,
+      "auc_roc": 0.8864425202905875
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.6475,
+      "f1_macro": 0.46249746525720886,
+      "precision_macro": 0.5397596167974374,
+      "recall_macro": 0.47668489284769383,
+      "auc_roc": 0.8738819354564482
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.645,
+      "f1_macro": 0.4980290467321374,
+      "precision_macro": 0.6604247736642591,
+      "recall_macro": 0.49485227974248175,
+      "auc_roc": 0.8769228332131869
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.62,
+      "f1_macro": 0.4102254997203332,
+      "precision_macro": 0.4075701110483719,
+      "recall_macro": 0.432641032424964,
+      "auc_roc": 0.8526099275188072
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.6725,
+      "f1_macro": 0.49875113259444825,
+      "precision_macro": 0.658587206978939,
+      "recall_macro": 0.49677690566481464,
+      "auc_roc": 0.8759728105648585
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.6125,
+      "f1_macro": 0.4130178253654141,
+      "precision_macro": 0.5889075944645402,
+      "recall_macro": 0.42780580298086246,
+      "auc_roc": 0.852380895819475
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.49420542991971567,
+      "precision_macro": 0.6345079232693911,
+      "recall_macro": 0.4902522268277626,
+      "auc_roc": 0.8787693019213101
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.6725,
+      "f1_macro": 0.49875113259444825,
+      "precision_macro": 0.658587206978939,
+      "recall_macro": 0.49677690566481464,
+      "auc_roc": 0.8759728105648585
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.6525,
+      "f1_macro": 0.4265485470832321,
+      "precision_macro": 0.4480217867600385,
+      "recall_macro": 0.45680248111238503,
+      "auc_roc": 0.865514602063139
+    },
+    "diversity": {
+      "disagreement": 0.2525,
+      "q_statistic": 0.8776930725886642,
+      "kl_divergence": 0.20609426498413086,
+      "double_fault": 0.2575,
+      "cka": 0.8221005797386169
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.67,
+      "f1_macro": 0.5327540417271277,
+      "precision_macro": 0.6191056645872789,
+      "recall_macro": 0.515881764999853,
+      "auc_roc": 0.8839880220360709
+    },
+    "diversity": {
+      "disagreement": 0.1475,
+      "q_statistic": 0.9471937235968618,
+      "kl_divergence": 0.08265937864780426,
+      "double_fault": 0.27,
+      "cka": 0.92530757188797
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.6825,
+      "f1_macro": 0.5281783999244032,
+      "precision_macro": 0.6788025274960211,
+      "recall_macro": 0.5236414145868242,
+      "auc_roc": 0.8872266098523308
+    },
+    "diversity": {
+      "disagreement": 0.26,
+      "q_statistic": 0.8443346276032474,
+      "kl_divergence": 0.24755609035491943,
+      "double_fault": 0.2375,
+      "cka": 0.7507296800613403
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.5236809544908783,
+      "precision_macro": 0.6922750073952834,
+      "recall_macro": 0.5160666725460799,
+      "auc_roc": 0.8826240128822676
+    },
+    "diversity": {
+      "disagreement": 0.1775,
+      "q_statistic": 0.937442502299908,
+      "kl_divergence": 0.09080460667610168,
+      "double_fault": 0.27,
+      "cka": 0.8945014476776123
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.6775,
+      "f1_macro": 0.4919195391179538,
+      "precision_macro": 0.6707092103298999,
+      "recall_macro": 0.49382837992768314,
+      "auc_roc": 0.8716103431810138
+    },
+    "diversity": {
+      "disagreement": 0.265,
+      "q_statistic": 0.9028905488795064,
+      "kl_divergence": 0.43891382217407227,
+      "double_fault": 0.27,
+      "cka": 0.5283108949661255
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.5068324386980883,
+      "precision_macro": 0.6453689659323463,
+      "recall_macro": 0.5076749860363936,
+      "auc_roc": 0.8769561835490756
+    },
+    "diversity": {
+      "disagreement": 0.265,
+      "q_statistic": 0.8445945945945946,
+      "kl_divergence": 0.2450910210609436,
+      "double_fault": 0.26,
+      "cka": 0.8059104681015015
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.6525,
+      "f1_macro": 0.4647208935229691,
+      "precision_macro": 0.6180833685593211,
+      "recall_macro": 0.47324161448687424,
+      "auc_roc": 0.8756680115096216
+    },
+    "diversity": {
+      "disagreement": 0.2325,
+      "q_statistic": 0.8882235528942116,
+      "kl_divergence": 0.21330100297927856,
+      "double_fault": 0.275,
+      "cka": 0.7818538546562195
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.645,
+      "f1_macro": 0.42100001660492703,
+      "precision_macro": 0.596477503341088,
+      "recall_macro": 0.438404915189464,
+      "auc_roc": 0.8615827039776072
+    },
+    "diversity": {
+      "disagreement": 0.285,
+      "q_statistic": 0.8574869196910555,
+      "kl_divergence": 0.49283623695373535,
+      "double_fault": 0.265,
+      "cka": 0.7343882918357849
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.65,
+      "f1_macro": 0.47620092325974683,
+      "precision_macro": 0.6320909090909091,
+      "recall_macro": 0.4823144310197843,
+      "auc_roc": 0.8656190806708348
+    },
+    "diversity": {
+      "disagreement": 0.175,
+      "q_statistic": 0.9472237493128093,
+      "kl_divergence": 0.09593233466148376,
+      "double_fault": 0.2875,
+      "cka": 0.9080022573471069
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.66,
+      "f1_macro": 0.47514596086174354,
+      "precision_macro": 0.6446972635207929,
+      "recall_macro": 0.4797407178763559,
+      "auc_roc": 0.8805637519650326
+    },
+    "diversity": {
+      "disagreement": 0.28,
+      "q_statistic": 0.8231844835363104,
+      "kl_divergence": 0.24361374974250793,
+      "double_fault": 0.235,
+      "cka": 0.4253664016723633
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.65,
+      "f1_macro": 0.4392398309484853,
+      "precision_macro": 0.6312285415733692,
+      "recall_macro": 0.4555448746215127,
+      "auc_roc": 0.8759083631358884
+    },
+    "diversity": {
+      "disagreement": 0.3475,
+      "q_statistic": 0.8803978496409012,
+      "kl_divergence": 0.19104664027690887,
+      "double_fault": 0.2508333333333333,
+      "cka": 0.8242294390996298
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.655,
+      "f1_macro": 0.48318099773642587,
+      "precision_macro": 0.5780901879090126,
+      "recall_macro": 0.4883640532674839,
+      "auc_roc": 0.8815795764604877
+    },
+    "diversity": {
+      "disagreement": 0.3125,
+      "q_statistic": 0.9142984046587991,
+      "kl_divergence": 0.1839110255241394,
+      "double_fault": 0.2691666666666667,
+      "cka": 0.8528810143470764
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.6625,
+      "f1_macro": 0.45172984297740265,
+      "precision_macro": 0.46703811025228426,
+      "recall_macro": 0.4707352206249816,
+      "auc_roc": 0.8750745128579489
+    },
+    "diversity": {
+      "disagreement": 0.365,
+      "q_statistic": 0.8877352089170341,
+      "kl_divergence": 0.23345184326171875,
+      "double_fault": 0.2758333333333334,
+      "cka": 0.5766517519950867
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.655,
+      "f1_macro": 0.42375658871757693,
+      "precision_macro": 0.5075852556382463,
+      "recall_macro": 0.45987594438075086,
+      "auc_roc": 0.8825027669036853
+    },
+    "diversity": {
+      "disagreement": 0.265,
+      "q_statistic": 0.9406574611152744,
+      "kl_divergence": 0.16048701107501984,
+      "double_fault": 0.2783333333333334,
+      "cka": 0.8406376043955485
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.67,
+      "f1_macro": 0.5198266812010247,
+      "precision_macro": 0.6667174075568696,
+      "recall_macro": 0.508950818708293,
+      "auc_roc": 0.8849021981562404
+    },
+    "diversity": {
+      "disagreement": 0.33,
+      "q_statistic": 0.9074582525901885,
+      "kl_divergence": 0.17540626227855682,
+      "double_fault": 0.2708333333333333,
+      "cka": 0.8833715120951334
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.4509264070994563,
+      "precision_macro": 0.4621245421245422,
+      "recall_macro": 0.47547549754534496,
+      "auc_roc": 0.8741924437202631
+    },
+    "diversity": {
+      "disagreement": 0.305,
+      "q_statistic": 0.9304665892132492,
+      "kl_divergence": 0.31739792227745056,
+      "double_fault": 0.29083333333333333,
+      "cka": 0.6957287589708964
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.66,
+      "f1_macro": 0.46478833640353423,
+      "precision_macro": 0.6406530225955283,
+      "recall_macro": 0.47897639415586324,
+      "auc_roc": 0.8635876130458973
+    },
+    "diversity": {
+      "disagreement": 0.3,
+      "q_statistic": 0.9272712026405504,
+      "kl_divergence": 0.22373925149440765,
+      "double_fault": 0.3,
+      "cka": 0.761915922164917
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.6625,
+      "f1_macro": 0.48736101571662555,
+      "precision_macro": 0.6665777891359287,
+      "recall_macro": 0.4940506217479495,
+      "auc_roc": 0.8811142709857082
+    },
+    "diversity": {
+      "disagreement": 0.32,
+      "q_statistic": 0.9059346473726407,
+      "kl_divergence": 0.21835999190807343,
+      "double_fault": 0.265,
+      "cka": 0.5835108061631521
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.67,
+      "f1_macro": 0.5037945092884201,
+      "precision_macro": 0.6528352337087278,
+      "recall_macro": 0.5031766469706324,
+      "auc_roc": 0.8876629013485837
+    },
+    "diversity": {
+      "disagreement": 0.3225,
+      "q_statistic": 0.8973336430461596,
+      "kl_divergence": 0.21059010922908783,
+      "double_fault": 0.26166666666666666,
+      "cka": 0.7736995816230774
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.6625,
+      "f1_macro": 0.4557454529263786,
+      "precision_macro": 0.4613502072493166,
+      "recall_macro": 0.47688949642825645,
+      "auc_roc": 0.8809824627744319
+    },
+    "diversity": {
+      "disagreement": 0.275,
+      "q_statistic": 0.9453706805674678,
+      "kl_divergence": 0.21833133697509766,
+      "double_fault": 0.2808333333333333,
+      "cka": 0.7765000859896342
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.6775,
+      "f1_macro": 0.5190316220547873,
+      "precision_macro": 0.6624330655957162,
+      "recall_macro": 0.5085657171414293,
+      "auc_roc": 0.8832897857446206
+    },
+    "diversity": {
+      "disagreement": 0.3725,
+      "q_statistic": 0.9125033092892605,
+      "kl_divergence": 0.19452516734600067,
+      "double_fault": 0.27208333333333334,
+      "cka": 0.8117214242617289
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.69,
+      "f1_macro": 0.5261582155492893,
+      "precision_macro": 0.6902388759963676,
+      "recall_macro": 0.5208178263809272,
+      "auc_roc": 0.8933073181929888
+    },
+    "diversity": {
+      "disagreement": 0.355,
+      "q_statistic": 0.9033409891089293,
+      "kl_divergence": 0.19703160226345062,
+      "double_fault": 0.25125,
+      "cka": 0.8087282280127207
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.64,
+      "f1_macro": 0.4318117524355169,
+      "precision_macro": 0.5907959404285416,
+      "recall_macro": 0.4454622688655673,
+      "auc_roc": 0.8762714853077712
+    },
+    "diversity": {
+      "disagreement": 0.46,
+      "q_statistic": 0.8481852072294291,
+      "kl_divergence": 0.283962607383728,
+      "double_fault": 0.27499999999999997,
+      "cka": 0.8014990389347076
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.6775,
+      "f1_macro": 0.5246208123897228,
+      "precision_macro": 0.694922991629819,
+      "recall_macro": 0.5115068936120176,
+      "auc_roc": 0.8826728630421565
+    },
+    "diversity": {
+      "disagreement": 0.3775,
+      "q_statistic": 0.9129701027879246,
+      "kl_divergence": 0.20550554990768433,
+      "double_fault": 0.26999999999999996,
+      "cka": 0.807062417268753
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.4688583397679838,
+      "precision_macro": 0.6338824826435446,
+      "recall_macro": 0.4764144398389041,
+      "auc_roc": 0.8867640602897854
+    },
+    "diversity": {
+      "disagreement": 0.4425,
+      "q_statistic": 0.8642130868011177,
+      "kl_divergence": 0.3048765957355499,
+      "double_fault": 0.26166666666666666,
+      "cka": 0.7996153136094412
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.68,
+      "f1_macro": 0.5075797617310918,
+      "precision_macro": 0.7224615863383514,
+      "recall_macro": 0.5028909074874328,
+      "auc_roc": 0.8915721082499983
+    },
+    "diversity": {
+      "disagreement": 0.3775,
+      "q_statistic": 0.904928687137519,
+      "kl_divergence": 0.20655615627765656,
+      "double_fault": 0.26,
+      "cka": 0.816353032986323
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.665,
+      "f1_macro": 0.5095213047377147,
+      "precision_macro": 0.6596981629667094,
+      "recall_macro": 0.5015142428785607,
+      "auc_roc": 0.88589423354585
+    },
+    "diversity": {
+      "disagreement": 0.3325,
+      "q_statistic": 0.9319334341659377,
+      "kl_divergence": 0.12724481523036957,
+      "double_fault": 0.27208333333333334,
+      "cka": 0.864149143298467
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.665,
+      "f1_macro": 0.4845108975133111,
+      "precision_macro": 0.6816856819193269,
+      "recall_macro": 0.48447511538348476,
+      "auc_roc": 0.8810062891429965
+    },
+    "diversity": {
+      "disagreement": 0.395,
+      "q_statistic": 0.9031546553038186,
+      "kl_divergence": 0.22355739772319794,
+      "double_fault": 0.2808333333333333,
+      "cka": 0.8084887266159058
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.49967690470125137,
+      "precision_macro": 0.649504107393308,
+      "recall_macro": 0.5037063821030662,
+      "auc_roc": 0.8834575709722511
+    },
+    "diversity": {
+      "disagreement": 0.38,
+      "q_statistic": 0.9099366408562978,
+      "kl_divergence": 0.21481291949748993,
+      "double_fault": 0.2725,
+      "cka": 0.829904705286026
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.47008652758153097,
+      "precision_macro": 0.665973812872547,
+      "recall_macro": 0.4833015845018666,
+      "auc_roc": 0.8832857641873432
+    },
+    "diversity": {
+      "disagreement": 0.35,
+      "q_statistic": 0.926282821954282,
+      "kl_divergence": 0.21221797168254852,
+      "double_fault": 0.2833333333333334,
+      "cka": 0.7975598673025767
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.46969807920496837,
+      "precision_macro": 0.6903580267282626,
+      "recall_macro": 0.48611488373460326,
+      "auc_roc": 0.8847740032934869
+    },
+    "diversity": {
+      "disagreement": 0.3975,
+      "q_statistic": 0.9177403182179737,
+      "kl_divergence": 0.29808521270751953,
+      "double_fault": 0.27,
+      "cka": 0.7125638127326965
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.4864639468882392,
+      "precision_macro": 0.6696330221526262,
+      "recall_macro": 0.4894579180997737,
+      "auc_roc": 0.8802737129235109
+    },
+    "diversity": {
+      "disagreement": 0.455,
+      "q_statistic": 0.88733755604653,
+      "kl_divergence": 0.23158133029937744,
+      "double_fault": 0.28075,
+      "cka": 0.811546242237091
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.6775,
+      "f1_macro": 0.5245100789263812,
+      "precision_macro": 0.6824925537939999,
+      "recall_macro": 0.5148331716494694,
+      "auc_roc": 0.8908808403065581
+    },
+    "diversity": {
+      "disagreement": 0.355,
+      "q_statistic": 0.9377895881079361,
+      "kl_divergence": 0.1734611541032791,
+      "double_fault": 0.27025,
+      "cka": 0.8467173039913177
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.6825,
+      "f1_macro": 0.5161718814340752,
+      "precision_macro": 0.6769849456370226,
+      "recall_macro": 0.5116121351089161,
+      "auc_roc": 0.8913884047966002
+    },
+    "diversity": {
+      "disagreement": 0.39,
+      "q_statistic": 0.9199710011202005,
+      "kl_divergence": 0.18810394406318665,
+      "double_fault": 0.264,
+      "cka": 0.8539387464523316
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.69,
+      "f1_macro": 0.5419239867548785,
+      "precision_macro": 0.6783337900794738,
+      "recall_macro": 0.5301828497515948,
+      "auc_roc": 0.8897390527115284
+    },
+    "diversity": {
+      "disagreement": 0.4225,
+      "q_statistic": 0.8877377621543502,
+      "kl_divergence": 0.21636858582496643,
+      "double_fault": 0.251,
+      "cka": 0.7983580589294433
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.6775,
+      "f1_macro": 0.486555491007376,
+      "precision_macro": 0.6886932798513515,
+      "recall_macro": 0.4931934032983508,
+      "auc_roc": 0.8880382531764461
+    },
+    "diversity": {
+      "disagreement": 0.4475,
+      "q_statistic": 0.8734024200089227,
+      "kl_divergence": 0.2832534909248352,
+      "double_fault": 0.25875000000000004,
+      "cka": 0.8049861311912536
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.4642904796434649,
+      "precision_macro": 0.7057431425346111,
+      "recall_macro": 0.47843637005026896,
+      "auc_roc": 0.8758579342022411
+    },
+    "diversity": {
+      "disagreement": 0.4325,
+      "q_statistic": 0.886399136533542,
+      "kl_divergence": 0.2139551192522049,
+      "double_fault": 0.26825,
+      "cka": 0.7986093759536743
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.665,
+      "f1_macro": 0.4596980821885939,
+      "precision_macro": 0.6475531477867926,
+      "recall_macro": 0.4753702560484463,
+      "auc_roc": 0.8773722173880228
+    },
+    "diversity": {
+      "disagreement": 0.4175,
+      "q_statistic": 0.914039861677263,
+      "kl_divergence": 0.18298493325710297,
+      "double_fault": 0.286,
+      "cka": 0.832613742351532
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.6625,
+      "f1_macro": 0.45276608503977844,
+      "precision_macro": 0.4705927051671733,
+      "recall_macro": 0.473683746362113,
+      "auc_roc": 0.8817140172798916
+    },
+    "diversity": {
+      "disagreement": 0.44,
+      "q_statistic": 0.8918097054976499,
+      "kl_divergence": 0.19734446704387665,
+      "double_fault": 0.28275,
+      "cka": 0.8306376755237579
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.66,
+      "f1_macro": 0.4546237647992034,
+      "precision_macro": 0.6131259438236183,
+      "recall_macro": 0.46643707557985714,
+      "auc_roc": 0.8775641080022307
+    },
+    "diversity": {
+      "disagreement": 0.4625,
+      "q_statistic": 0.8613549278741157,
+      "kl_divergence": 0.23163947463035583,
+      "double_fault": 0.26025000000000004,
+      "cka": 0.8386213898658752
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.6625,
+      "f1_macro": 0.46227095020863074,
+      "precision_macro": 0.6524213354524985,
+      "recall_macro": 0.4756501161184114,
+      "auc_roc": 0.8919329764281316
+    },
+    "diversity": {
+      "disagreement": 0.435,
+      "q_statistic": 0.9116041923797693,
+      "kl_divergence": 0.19745297729969025,
+      "double_fault": 0.26266666666666666,
+      "cka": 0.8638953963915507
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.6575,
+      "f1_macro": 0.4263067078476678,
+      "precision_macro": 0.5887164369640623,
+      "recall_macro": 0.450422435840903,
+      "auc_roc": 0.8767967014279442
+    },
+    "diversity": {
+      "disagreement": 0.45,
+      "q_statistic": 0.8958229081338761,
+      "kl_divergence": 0.20303086936473846,
+      "double_fault": 0.26949999999999996,
+      "cka": 0.8258477449417114
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.6725,
+      "f1_macro": 0.45266939717166405,
+      "precision_macro": 0.46296405083653536,
+      "recall_macro": 0.47879883587617955,
+      "auc_roc": 0.8786146582014396
+    },
+    "diversity": {
+      "disagreement": 0.46,
+      "q_statistic": 0.902620706023441,
+      "kl_divergence": 0.2698805034160614,
+      "double_fault": 0.2801666666666666,
+      "cka": 0.6740258157253265
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.655,
+      "f1_macro": 0.46019973455166185,
+      "precision_macro": 0.6219899100223645,
+      "recall_macro": 0.47041008907311055,
+      "auc_roc": 0.8814621911806194
+    },
+    "diversity": {
+      "disagreement": 0.495,
+      "q_statistic": 0.8717068568422799,
+      "kl_divergence": 0.3187381625175476,
+      "double_fault": 0.2601666666666667,
+      "cka": 0.6648179590702057
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.6775,
+      "f1_macro": 0.49133831043043863,
+      "precision_macro": 0.6976053518654416,
+      "recall_macro": 0.4964926360349238,
+      "auc_roc": 0.8880719031751985
+    },
+    "diversity": {
+      "disagreement": 0.4675,
+      "q_statistic": 0.8928159365764184,
+      "kl_divergence": 0.21658064424991608,
+      "double_fault": 0.254,
+      "cka": 0.7109656413396199
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.6625,
+      "f1_macro": 0.47747138709290826,
+      "precision_macro": 0.6388295729968261,
+      "recall_macro": 0.48256136637563574,
+      "auc_roc": 0.8803774331680303
+    },
+    "diversity": {
+      "disagreement": 0.4575,
+      "q_statistic": 0.8952682596847154,
+      "kl_divergence": 0.2326209396123886,
+      "double_fault": 0.27299999999999996,
+      "cka": 0.821415917078654
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.5329434534322383,
+      "precision_macro": 0.6391115799343648,
+      "recall_macro": 0.5175412293853074,
+      "auc_roc": 0.8838525243060567
+    },
+    "diversity": {
+      "disagreement": 0.4675,
+      "q_statistic": 0.895564500217119,
+      "kl_divergence": 0.2330005019903183,
+      "double_fault": 0.26716666666666666,
+      "cka": 0.7955472866694132
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.4743899981773974,
+      "precision_macro": 0.6393151214483603,
+      "recall_macro": 0.4854951935796808,
+      "auc_roc": 0.8829058431247778
+    },
+    "diversity": {
+      "disagreement": 0.4575,
+      "q_statistic": 0.8994942256330115,
+      "kl_divergence": 0.23053698241710663,
+      "double_fault": 0.26983333333333337,
+      "cka": 0.8232469320297241
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.6575,
+      "f1_macro": 0.4753582407985831,
+      "precision_macro": 0.6199317652726224,
+      "recall_macro": 0.4775938501337566,
+      "auc_roc": 0.872507860773886
+    },
+    "diversity": {
+      "disagreement": 0.485,
+      "q_statistic": 0.86741970683211,
+      "kl_divergence": 0.28745749592781067,
+      "double_fault": 0.26483333333333337,
+      "cka": 0.7817708492279053
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.65,
+      "f1_macro": 0.41955981733880315,
+      "precision_macro": 0.5821179949483541,
+      "recall_macro": 0.449275950260164,
+      "auc_roc": 0.8816965280270861
+    },
+    "diversity": {
+      "disagreement": 0.435,
+      "q_statistic": 0.9247781767655302,
+      "kl_divergence": 0.21324945986270905,
+      "double_fault": 0.2903333333333334,
+      "cka": 0.8170649449030558
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.6725,
+      "f1_macro": 0.4825312709362854,
+      "precision_macro": 0.694314119221986,
+      "recall_macro": 0.4870041449863304,
+      "auc_roc": 0.8873837731312593
+    },
+    "diversity": {
+      "disagreement": 0.45,
+      "q_statistic": 0.9102078266462693,
+      "kl_divergence": 0.2001136839389801,
+      "double_fault": 0.26357142857142857,
+      "cka": 0.7312254621869042
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.6775,
+      "f1_macro": 0.4962896073374717,
+      "precision_macro": 0.7025732124681978,
+      "recall_macro": 0.49738924655319405,
+      "auc_roc": 0.8931464363186159
+    },
+    "diversity": {
+      "disagreement": 0.4675,
+      "q_statistic": 0.9054903862612601,
+      "kl_divergence": 0.20129244029521942,
+      "double_fault": 0.2530952380952381,
+      "cka": 0.7261483867963155
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.66,
+      "f1_macro": 0.46375823116257714,
+      "precision_macro": 0.6434460768878274,
+      "recall_macro": 0.4718093894229356,
+      "auc_roc": 0.8760685428643219
+    },
+    "diversity": {
+      "disagreement": 0.47,
+      "q_statistic": 0.9066720010635654,
+      "kl_divergence": 0.244099959731102,
+      "double_fault": 0.2866666666666666,
+      "cka": 0.7532855499358404
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.6825,
+      "f1_macro": 0.486395431557178,
+      "precision_macro": 0.6352162184168806,
+      "recall_macro": 0.497154657965135,
+      "auc_roc": 0.8891101493999889
+    },
+    "diversity": {
+      "disagreement": 0.51,
+      "q_statistic": 0.8583844075656178,
+      "kl_divergence": 0.2523210048675537,
+      "double_fault": 0.24845238095238095,
+      "cka": 0.726168521812984
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.655,
+      "f1_macro": 0.44202985644846116,
+      "precision_macro": 0.6288404313404314,
+      "recall_macro": 0.46155951436046677,
+      "auc_roc": 0.886078215660663
+    },
+    "diversity": {
+      "disagreement": 0.4875,
+      "q_statistic": 0.8948508379406194,
+      "kl_divergence": 0.23478743433952332,
+      "double_fault": 0.2669047619047619,
+      "cka": 0.7084626101312184
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.665,
+      "f1_macro": 0.4569988336111718,
+      "precision_macro": 0.6156243238321711,
+      "recall_macro": 0.46822588705647183,
+      "auc_roc": 0.8807146832625927
+    },
+    "diversity": {
+      "disagreement": 0.515,
+      "q_statistic": 0.8664897756407038,
+      "kl_divergence": 0.24520449340343475,
+      "double_fault": 0.2576190476190477,
+      "cka": 0.7274926248050871
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.49810779125433635,
+      "precision_macro": 0.653459607197925,
+      "recall_macro": 0.4986935943792809,
+      "auc_roc": 0.885232945065187
+    },
+    "diversity": {
+      "disagreement": 0.505,
+      "q_statistic": 0.8738558600773374,
+      "kl_divergence": 0.2359381467103958,
+      "double_fault": 0.2642857142857143,
+      "cka": 0.8396809526852199
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.6775,
+      "f1_macro": 0.4957214535628009,
+      "precision_macro": 0.6644461612036935,
+      "recall_macro": 0.497669106623159,
+      "auc_roc": 0.8904885818244486
+    },
+    "diversity": {
+      "disagreement": 0.4625,
+      "q_statistic": 0.8998023493490518,
+      "kl_divergence": 0.2616594135761261,
+      "double_fault": 0.2646428571428571,
+      "cka": 0.7957298556963602
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.67,
+      "f1_macro": 0.49693011650225216,
+      "precision_macro": 0.6615985249318582,
+      "recall_macro": 0.4938357291942264,
+      "auc_roc": 0.8941458257810158
+    },
+    "diversity": {
+      "disagreement": 0.49,
+      "q_statistic": 0.8728823192906118,
+      "kl_divergence": 0.2610924243927002,
+      "double_fault": 0.24952380952380948,
+      "cka": 0.7146642406781515
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.48038282419515965,
+      "precision_macro": 0.6324938271604938,
+      "recall_macro": 0.4824487756121939,
+      "auc_roc": 0.8780002315414117
+    },
+    "diversity": {
+      "disagreement": 0.4975,
+      "q_statistic": 0.8764111618259398,
+      "kl_divergence": 0.24411055445671082,
+      "double_fault": 0.26821428571428574,
+      "cka": 0.8228775262832642
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.6725,
+      "f1_macro": 0.4702481750840544,
+      "precision_macro": 0.644264973198817,
+      "recall_macro": 0.4789705147426287,
+      "auc_roc": 0.8822794082312477
+    },
+    "diversity": {
+      "disagreement": 0.495,
+      "q_statistic": 0.8864606556069524,
+      "kl_divergence": 0.29032379388809204,
+      "double_fault": 0.265,
+      "cka": 0.7726666735751289
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.68,
+      "f1_macro": 0.49680888694618924,
+      "precision_macro": 0.6811665534445102,
+      "recall_macro": 0.5010976864508921,
+      "auc_roc": 0.8813295149608805
+    },
+    "diversity": {
+      "disagreement": 0.485,
+      "q_statistic": 0.9023251785706454,
+      "kl_divergence": 0.24778339266777039,
+      "double_fault": 0.26892857142857135,
+      "cka": 0.7057260274887085
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.5203887150377217,
+      "precision_macro": 0.6777937145407025,
+      "recall_macro": 0.5085657171414294,
+      "auc_roc": 0.890899196645884
+    },
+    "diversity": {
+      "disagreement": 0.5075,
+      "q_statistic": 0.8953425358422008,
+      "kl_divergence": 0.23187710344791412,
+      "double_fault": 0.2684821428571429,
+      "cka": 0.8180576286145619
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.665,
+      "f1_macro": 0.4468630973210831,
+      "precision_macro": 0.4725241425241425,
+      "recall_macro": 0.46946085780639085,
+      "auc_roc": 0.8807697119839124
+    },
+    "diversity": {
+      "disagreement": 0.4825,
+      "q_statistic": 0.9017612078004534,
+      "kl_divergence": 0.22591230273246765,
+      "double_fault": 0.27687500000000004,
+      "cka": 0.795756037746157
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.685,
+      "f1_macro": 0.4879136444939167,
+      "precision_macro": 0.6969107038072555,
+      "recall_macro": 0.49444072081606255,
+      "auc_roc": 0.8838218924465272
+    },
+    "diversity": {
+      "disagreement": 0.5125,
+      "q_statistic": 0.874027782813125,
+      "kl_divergence": 0.24079349637031555,
+      "double_fault": 0.256875,
+      "cka": 0.7529763802886009
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.475021184320031,
+      "precision_macro": 0.6848443826704697,
+      "recall_macro": 0.4825466678425493,
+      "auc_roc": 0.8846353394239322
+    },
+    "diversity": {
+      "disagreement": 0.51,
+      "q_statistic": 0.8861896040635224,
+      "kl_divergence": 0.2731598913669586,
+      "double_fault": 0.2702678571428571,
+      "cka": 0.6857450508645603
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.6725,
+      "f1_macro": 0.508263036176422,
+      "precision_macro": 0.6880253169154771,
+      "recall_macro": 0.5064773495605139,
+      "auc_roc": 0.894306133419953
+    },
+    "diversity": {
+      "disagreement": 0.5,
+      "q_statistic": 0.8891829417875424,
+      "kl_divergence": 0.21031548082828522,
+      "double_fault": 0.25562499999999994,
+      "cka": 0.7406778495226588
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.67,
+      "f1_macro": 0.4713930762818113,
+      "precision_macro": 0.6864102414531161,
+      "recall_macro": 0.4827841961372255,
+      "auc_roc": 0.8775500532478373
+    },
+    "diversity": {
+      "disagreement": 0.4775,
+      "q_statistic": 0.8989170453478711,
+      "kl_divergence": 0.18533262610435486,
+      "double_fault": 0.2760714285714286,
+      "cka": 0.8137759140559605
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.685,
+      "f1_macro": 0.5243922074687027,
+      "precision_macro": 0.6969655985573588,
+      "recall_macro": 0.5148302319428522,
+      "auc_roc": 0.8903801449406895
+    },
+    "diversity": {
+      "disagreement": 0.4875,
+      "q_statistic": 0.8914689600066737,
+      "kl_divergence": 0.26425325870513916,
+      "double_fault": 0.2604464285714286,
+      "cka": 0.7949608032192502
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.665,
+      "f1_macro": 0.42363133640552997,
+      "precision_macro": 0.4387332056330296,
+      "recall_macro": 0.45718170326601404,
+      "auc_roc": 0.8793044353673082
+    },
+    "diversity": {
+      "disagreement": 0.495,
+      "q_statistic": 0.897857415695321,
+      "kl_divergence": 0.3003334701061249,
+      "double_fault": 0.2827678571428572,
+      "cka": 0.7510653606482914
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.68,
+      "f1_macro": 0.4878524774339462,
+      "precision_macro": 0.6859236366336267,
+      "recall_macro": 0.49495810918070376,
+      "auc_roc": 0.8876082493812685
+    },
+    "diversity": {
+      "disagreement": 0.5175,
+      "q_statistic": 0.8885938427896185,
+      "kl_divergence": 0.27990880608558655,
+      "double_fault": 0.26687500000000003,
+      "cka": 0.706019849412971
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.5000988215434622,
+      "precision_macro": 0.6431158380039292,
+      "recall_macro": 0.49628950230766977,
+      "auc_roc": 0.8796211354780142
+    },
+    "diversity": {
+      "disagreement": 0.49,
+      "q_statistic": 0.9016620991363413,
+      "kl_divergence": 0.21699641644954681,
+      "double_fault": 0.27125,
+      "cka": 0.816301531261868
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.665,
+      "f1_macro": 0.4427593517370287,
+      "precision_macro": 0.46682865238115373,
+      "recall_macro": 0.4685686568480465,
+      "auc_roc": 0.883899880807466
+    },
+    "diversity": {
+      "disagreement": 0.5025,
+      "q_statistic": 0.9044380599458103,
+      "kl_divergence": 0.26005232334136963,
+      "double_fault": 0.2735416666666668,
+      "cka": 0.6922427515188853
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.6625,
+      "f1_macro": 0.44104954544898894,
+      "precision_macro": 0.6399722878295017,
+      "recall_macro": 0.4619343269541699,
+      "auc_roc": 0.8741239019290179
+    },
+    "diversity": {
+      "disagreement": 0.4925,
+      "q_statistic": 0.8983600727050626,
+      "kl_divergence": 0.22189131379127502,
+      "double_fault": 0.281875,
+      "cka": 0.8095807615253661
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.44854507243254044,
+      "precision_macro": 0.6518468091048737,
+      "recall_macro": 0.4703801040656142,
+      "auc_roc": 0.884020826183509
+    },
+    "diversity": {
+      "disagreement": 0.5075,
+      "q_statistic": 0.8945072490793176,
+      "kl_divergence": 0.23823221027851105,
+      "double_fault": 0.2705555555555556,
+      "cka": 0.8088918411069446
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.67,
+      "f1_macro": 0.4739859394666242,
+      "precision_macro": 0.6757756633001006,
+      "recall_macro": 0.4850903959784813,
+      "auc_roc": 0.8870298119125909
+    },
+    "diversity": {
+      "disagreement": 0.4875,
+      "q_statistic": 0.9064920874738901,
+      "kl_divergence": 0.18932995200157166,
+      "double_fault": 0.2685416666666666,
+      "cka": 0.8495302432113223
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.45490587522113185,
+      "precision_macro": 0.47058182127949566,
+      "recall_macro": 0.479180997736426,
+      "auc_roc": 0.8803765030917615
+    },
+    "diversity": {
+      "disagreement": 0.5075,
+      "q_statistic": 0.9016101158252324,
+      "kl_divergence": 0.23916581273078918,
+      "double_fault": 0.2790972222222223,
+      "cka": 0.795962287320031
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.4250721478251842,
+      "precision_macro": 0.4254563021519543,
+      "recall_macro": 0.46063291883470026,
+      "auc_roc": 0.8869923565908362
+    },
+    "diversity": {
+      "disagreement": 0.5075,
+      "q_statistic": 0.8922264162498492,
+      "kl_divergence": 0.25622403621673584,
+      "double_fault": 0.26993055555555556,
+      "cka": 0.7265155638257662
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.4356929456900819,
+      "precision_macro": 0.48875744599866777,
+      "recall_macro": 0.4642134814945468,
+      "auc_roc": 0.8794158633847772
+    },
+    "diversity": {
+      "disagreement": 0.4975,
+      "q_statistic": 0.9071019017518983,
+      "kl_divergence": 0.2243938446044922,
+      "double_fault": 0.28125,
+      "cka": 0.7836390021774504
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.6675,
+      "f1_macro": 0.46495685518760743,
+      "precision_macro": 0.6428395657742106,
+      "recall_macro": 0.47769174236411205,
+      "auc_roc": 0.8771986310941813
+    },
+    "diversity": {
+      "disagreement": 0.5125,
+      "q_statistic": 0.8874301351016931,
+      "kl_divergence": 0.27565428614616394,
+      "double_fault": 0.279375,
+      "cka": 0.7032213004098998
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.4780365278077496,
+      "precision_macro": 0.6874396048470495,
+      "recall_macro": 0.4881565099803039,
+      "auc_roc": 0.883374650238979
+    },
+    "diversity": {
+      "disagreement": 0.5175,
+      "q_statistic": 0.898724536000364,
+      "kl_divergence": 0.22410236299037933,
+      "double_fault": 0.27155555555555555,
+      "cka": 0.7370660761992137
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.67,
+      "f1_macro": 0.46262071504423,
+      "precision_macro": 0.6878449886643913,
+      "recall_macro": 0.477669106623159,
+      "auc_roc": 0.8849745198378154
+    },
+    "diversity": {
+      "disagreement": 0.5075,
+      "q_statistic": 0.8988197633421164,
+      "kl_divergence": 0.23678898811340332,
+      "double_fault": 0.2683333333333333,
+      "cka": 0.7365665521886614
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.6925,
+      "f1_macro": 0.5518056194732125,
+      "precision_macro": 0.7169336717595416,
+      "recall_macro": 0.5350604109709851,
+      "auc_roc": 0.8869242912384581
+    },
+    "diversity": {
+      "disagreement": 0.5225,
+      "q_statistic": 0.8946678123498342,
+      "kl_divergence": 0.24112220108509064,
+      "double_fault": 0.264,
+      "cka": 0.7853115677833558
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.6725,
+      "f1_macro": 0.4461768182202082,
+      "precision_macro": 0.48921359259675545,
+      "recall_macro": 0.47278419613722555,
+      "auc_roc": 0.8856118348630805
+    },
+    "diversity": {
+      "disagreement": 0.4975,
+      "q_statistic": 0.9102617429666874,
+      "kl_divergence": 0.24727782607078552,
+      "double_fault": 0.2788333333333333,
+      "cka": 0.7760323378774855
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.67,
+      "f1_macro": 0.4499297231582989,
+      "precision_macro": 0.4897516975777846,
+      "recall_macro": 0.47278419613722544,
+      "auc_roc": 0.8862781641898738
+    },
+    "diversity": {
+      "disagreement": 0.5125,
+      "q_statistic": 0.8951194072902359,
+      "kl_divergence": 0.24313800036907196,
+      "double_fault": 0.2711111111111112,
+      "cka": 0.7231456293000116
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.675,
+      "f1_macro": 0.47212520661254176,
+      "precision_macro": 0.6664348983663272,
+      "recall_macro": 0.4852153335097157,
+      "auc_roc": 0.8856808364658217
+    },
+    "diversity": {
+      "disagreement": 0.5425,
+      "q_statistic": 0.8811876585940088,
+      "kl_divergence": 0.24851758778095245,
+      "double_fault": 0.2604444444444445,
+      "cka": 0.7404526227050358
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.6725,
+      "f1_macro": 0.49031014213588203,
+      "precision_macro": 0.6756988452867685,
+      "recall_macro": 0.49227415703912747,
+      "auc_roc": 0.8816517996619018
+    },
+    "diversity": {
+      "disagreement": 0.49,
+      "q_statistic": 0.9151083453235349,
+      "kl_divergence": 0.21253526210784912,
+      "double_fault": 0.2795555555555555,
+      "cka": 0.7844839612642924
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.6625,
+      "f1_macro": 0.43476496736246617,
+      "precision_macro": 0.4475917715618591,
+      "recall_macro": 0.4621718552488462,
+      "auc_roc": 0.8799793686391821
+    },
+    "diversity": {
+      "disagreement": 0.495,
+      "q_statistic": 0.9092582933512753,
+      "kl_divergence": 0.19650334119796753,
+      "double_fault": 0.27583333333333326,
+      "cka": 0.8168303396966722
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.67,
+      "f1_macro": 0.47272644411251025,
+      "precision_macro": 0.6873827702128767,
+      "recall_macro": 0.48255401710909257,
+      "auc_roc": 0.8856527095191234
+    },
+    "diversity": {
+      "disagreement": 0.49,
+      "q_statistic": 0.9150713827084718,
+      "kl_divergence": 0.206565260887146,
+      "double_fault": 0.2758888888888889,
+      "cka": 0.8170794049898783
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.6575,
+      "f1_macro": 0.4487236266848485,
+      "precision_macro": 0.6307271923929252,
+      "recall_macro": 0.4659073404474233,
+      "auc_roc": 0.8815831417111226
+    },
+    "diversity": {
+      "disagreement": 0.49,
+      "q_statistic": 0.9037922215227632,
+      "kl_divergence": 0.1963254064321518,
+      "double_fault": 0.2733888888888889,
+      "cka": 0.7693301538626353
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "retinamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8803418803418803,
+      "precision_macro": 0.9027777777777777,
+      "recall_macro": 0.8634085213032581,
+      "auc_roc": 0.9469507101086049
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "step": 1,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9067745966208508,
+      "precision_macro": 0.9258460140813083,
+      "recall_macro": 0.8916040100250626,
+      "auc_roc": 0.9463241436925647
+    },
+    "diversity": {
+      "disagreement": 0.10897435897435898,
+      "q_statistic": 0.9024390243902439,
+      "kl_divergence": 0.33447110652923584,
+      "double_fault": 0.057692307692307696,
+      "cka": 0.5283423662185669
+    },
+    "n_models": 2,
+    "method": "average",
+    "step": 2,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9230769230769231,
+      "f1_macro": 0.8956289027653881,
+      "precision_macro": 0.9296046287367405,
+      "recall_macro": 0.8721804511278195,
+      "auc_roc": 0.9479949874686717
+    },
+    "diversity": {
+      "disagreement": 0.15384615384615385,
+      "q_statistic": 0.9035055647643855,
+      "kl_divergence": 0.2636542320251465,
+      "double_fault": 0.05769230769230769,
+      "cka": 0.5971220036347707
+    },
+    "n_models": 3,
+    "method": "average",
+    "step": 3,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9051671732522797,
+      "precision_macro": 0.9342384887839433,
+      "recall_macro": 0.8840852130325814,
+      "auc_roc": 0.9440267335004177
+    },
+    "diversity": {
+      "disagreement": 0.17307692307692307,
+      "q_statistic": 0.9206285278201397,
+      "kl_divergence": 0.22058077156543732,
+      "double_fault": 0.06196581196581197,
+      "cka": 0.6408854772647222
+    },
+    "n_models": 4,
+    "method": "average",
+    "step": 4,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9051671732522797,
+      "precision_macro": 0.9342384887839433,
+      "recall_macro": 0.8840852130325814,
+      "auc_roc": 0.9530075187969925
+    },
+    "diversity": {
+      "disagreement": 0.23717948717948717,
+      "q_statistic": 0.8797172325210549,
+      "kl_divergence": 0.29952386021614075,
+      "double_fault": 0.05897435897435897,
+      "cka": 0.4758025974035263
+    },
+    "n_models": 5,
+    "method": "average",
+    "step": 5,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9051671732522797,
+      "precision_macro": 0.9342384887839433,
+      "recall_macro": 0.8840852130325814,
+      "auc_roc": 0.9511278195488722
+    },
+    "diversity": {
+      "disagreement": 0.24358974358974358,
+      "q_statistic": 0.8942270631763205,
+      "kl_divergence": 0.26199108362197876,
+      "double_fault": 0.06324786324786326,
+      "cka": 0.5224976023038228
+    },
+    "n_models": 6,
+    "method": "average",
+    "step": 6,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9051671732522797,
+      "precision_macro": 0.9342384887839433,
+      "recall_macro": 0.8840852130325814,
+      "auc_roc": 0.9511278195488722
+    },
+    "diversity": {
+      "disagreement": 0.2564102564102564,
+      "q_statistic": 0.9016671696634191,
+      "kl_divergence": 0.2374686896800995,
+      "double_fault": 0.06410256410256411,
+      "cka": 0.5569216360648473
+    },
+    "n_models": 7,
+    "method": "average",
+    "step": 7,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9051671732522797,
+      "precision_macro": 0.9342384887839433,
+      "recall_macro": 0.8840852130325814,
+      "auc_roc": 0.9546783625730995
+    },
+    "diversity": {
+      "disagreement": 0.2564102564102564,
+      "q_statistic": 0.915309312667146,
+      "kl_divergence": 0.22205401957035065,
+      "double_fault": 0.06433150183150184,
+      "cka": 0.5848642364144325
+    },
+    "n_models": 8,
+    "method": "average",
+    "step": 8,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9051671732522797,
+      "precision_macro": 0.9342384887839433,
+      "recall_macro": 0.8840852130325814,
+      "auc_roc": 0.9536340852130326
+    },
+    "diversity": {
+      "disagreement": 0.2692307692307692,
+      "q_statistic": 0.9171782208415773,
+      "kl_divergence": 0.22214004397392273,
+      "double_fault": 0.06712962962962964,
+      "cka": 0.5701303353740109
+    },
+    "n_models": 9,
+    "method": "average",
+    "step": 9,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9051671732522797,
+      "precision_macro": 0.9342384887839433,
+      "recall_macro": 0.8840852130325814,
+      "auc_roc": 0.9576023391812865
+    },
+    "diversity": {
+      "disagreement": 0.27564102564102566,
+      "q_statistic": 0.9213769432277962,
+      "kl_divergence": 0.21360300481319427,
+      "double_fault": 0.06752136752136753,
+      "cka": 0.573678222960896
+    },
+    "n_models": 10,
+    "method": "average",
+    "step": 10,
+    "dataset": "breastmnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9250208855472013
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8487068965517242,
+      "precision_macro": 0.8612845673505798,
+      "recall_macro": 0.8383458646616542,
+      "auc_roc": 0.9097744360902256
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8487068965517242,
+      "precision_macro": 0.8612845673505798,
+      "recall_macro": 0.8383458646616542,
+      "auc_roc": 0.9097744360902256
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8534401768444322,
+      "precision_macro": 0.8789846517119244,
+      "recall_macro": 0.8352130325814536,
+      "auc_roc": 0.9392230576441103
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8655172413793104,
+      "precision_macro": 0.8786797502230151,
+      "recall_macro": 0.8546365914786966,
+      "auc_roc": 0.9509189640768588
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8655172413793104,
+      "precision_macro": 0.8786797502230151,
+      "recall_macro": 0.8546365914786966,
+      "auc_roc": 0.9509189640768588
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.8653846153846154,
+      "f1_macro": 0.8249158249158248,
+      "precision_macro": 0.8333333333333334,
+      "recall_macro": 0.8176691729323309,
+      "auc_roc": 0.927109440267335
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.8653846153846154,
+      "f1_macro": 0.8085442113260475,
+      "precision_macro": 0.864105348900353,
+      "recall_macro": 0.7800751879699248,
+      "auc_roc": 0.9189640768588136
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8632478632478633,
+      "precision_macro": 0.8847222222222222,
+      "recall_macro": 0.8471177944862156,
+      "auc_roc": 0.927109440267335
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8655172413793104,
+      "precision_macro": 0.8786797502230151,
+      "recall_macro": 0.8546365914786966,
+      "auc_roc": 0.9440267335004178
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.8782051282051282,
+      "f1_macro": 0.8389743032541968,
+      "precision_macro": 0.8549852373381785,
+      "recall_macro": 0.8264411027568923,
+      "auc_roc": 0.9423558897243107
+    },
+    "diversity": {
+      "disagreement": 0.05128205128205128,
+      "q_statistic": 0.9880418535127056,
+      "kl_divergence": 0.0352354571223259,
+      "double_fault": 0.09615384615384616,
+      "cka": 0.8819878697395325
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9166666666666666,
+      "f1_macro": 0.8879248411163305,
+      "precision_macro": 0.9158205430932704,
+      "recall_macro": 0.8677944862155389,
+      "auc_roc": 0.9479949874686716
+    },
+    "diversity": {
+      "disagreement": 0.1346153846153846,
+      "q_statistic": 0.923836389280677,
+      "kl_divergence": 0.5483464002609253,
+      "double_fault": 0.07051282051282051,
+      "cka": 0.29146721959114075
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8375,
+      "precision_macro": 0.8904761904761904,
+      "recall_macro": 0.8082706766917294,
+      "auc_roc": 0.9527986633249791
+    },
+    "diversity": {
+      "disagreement": 0.11538461538461539,
+      "q_statistic": 0.8865143699336773,
+      "kl_divergence": 0.3506625294685364,
+      "double_fault": 0.0641025641025641,
+      "cka": 0.26419731974601746
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8803418803418803,
+      "precision_macro": 0.9027777777777777,
+      "recall_macro": 0.8634085213032581,
+      "auc_roc": 0.9611528822055138
+    },
+    "diversity": {
+      "disagreement": 0.10256410256410256,
+      "q_statistic": 0.8924731182795699,
+      "kl_divergence": 0.28918692469596863,
+      "double_fault": 0.05128205128205128,
+      "cka": 0.6253021955490112
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8803418803418803,
+      "precision_macro": 0.9027777777777777,
+      "recall_macro": 0.8634085213032581,
+      "auc_roc": 0.9611528822055138
+    },
+    "diversity": {
+      "disagreement": 0.10256410256410256,
+      "q_statistic": 0.8924731182795699,
+      "kl_divergence": 0.28918692469596863,
+      "double_fault": 0.05128205128205128,
+      "cka": 0.6253021955490112
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.927109440267335
+    },
+    "diversity": {
+      "disagreement": 0.07692307692307693,
+      "q_statistic": 0.9532710280373832,
+      "kl_divergence": 0.1553191989660263,
+      "double_fault": 0.07051282051282051,
+      "cka": 0.7624448537826538
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8683544303797468,
+      "precision_macro": 0.9057649667405765,
+      "recall_macro": 0.8439849624060151,
+      "auc_roc": 0.9298245614035087
+    },
+    "diversity": {
+      "disagreement": 0.08333333333333333,
+      "q_statistic": 0.9437751004016064,
+      "kl_divergence": 0.1323215663433075,
+      "double_fault": 0.07051282051282051,
+      "cka": 0.7636163830757141
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9621971595655806
+    },
+    "diversity": {
+      "disagreement": 0.07692307692307693,
+      "q_statistic": 0.951967978652435,
+      "kl_divergence": 0.12964102625846863,
+      "double_fault": 0.07051282051282051,
+      "cka": 0.6152670979499817
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.847996790279131,
+      "precision_macro": 0.8956129032258064,
+      "recall_macro": 0.8201754385964912,
+      "auc_roc": 0.9383876357560568
+    },
+    "diversity": {
+      "disagreement": 0.10256410256410256,
+      "q_statistic": 0.9188640973630832,
+      "kl_divergence": 0.25400036573410034,
+      "double_fault": 0.07051282051282051,
+      "cka": 0.5231813788414001
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.8717948717948718,
+      "f1_macro": 0.8260481712756467,
+      "precision_macro": 0.854387656702025,
+      "recall_macro": 0.8070175438596491,
+      "auc_roc": 0.9335839598997494
+    },
+    "diversity": {
+      "disagreement": 0.09615384615384616,
+      "q_statistic": 0.9348837209302325,
+      "kl_divergence": 0.09838606417179108,
+      "double_fault": 0.08333333333333333,
+      "cka": 0.7398935556411743
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8582784465137406,
+      "precision_macro": 0.9007056451612903,
+      "recall_macro": 0.8320802005012531,
+      "auc_roc": 0.9598997493734336
+    },
+    "diversity": {
+      "disagreement": 0.1858974358974359,
+      "q_statistic": 0.9137322386605066,
+      "kl_divergence": 0.42331811785697937,
+      "double_fault": 0.07478632478632478,
+      "cka": 0.4524643321832021
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8555555555555556,
+      "precision_macro": 0.9111111111111111,
+      "recall_macro": 0.8245614035087718,
+      "auc_roc": 0.9340016708437762
+    },
+    "diversity": {
+      "disagreement": 0.17307692307692307,
+      "q_statistic": 0.8669648871649641,
+      "kl_divergence": 0.18376392126083374,
+      "double_fault": 0.05982905982905983,
+      "cka": 0.6200234293937683
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8534401768444322,
+      "precision_macro": 0.8789846517119244,
+      "recall_macro": 0.8352130325814536,
+      "auc_roc": 0.9592731829573935
+    },
+    "diversity": {
+      "disagreement": 0.17307692307692307,
+      "q_statistic": 0.9265844959087577,
+      "kl_divergence": 0.4309723377227783,
+      "double_fault": 0.06837606837606837,
+      "cka": 0.4555175304412842
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8434433541480821,
+      "precision_macro": 0.873191899710704,
+      "recall_macro": 0.8233082706766917,
+      "auc_roc": 0.9358813700918964
+    },
+    "diversity": {
+      "disagreement": 0.14743589743589744,
+      "q_statistic": 0.9317106244491152,
+      "kl_divergence": 0.15783290565013885,
+      "double_fault": 0.08333333333333333,
+      "cka": 0.6474945743878683
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9517543859649122
+    },
+    "diversity": {
+      "disagreement": 0.12179487179487179,
+      "q_statistic": 0.9482401477912793,
+      "kl_divergence": 0.10872632265090942,
+      "double_fault": 0.07692307692307693,
+      "cka": 0.6522598266601562
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9678362573099415
+    },
+    "diversity": {
+      "disagreement": 0.14743589743589744,
+      "q_statistic": 0.8932980631963328,
+      "kl_divergence": 0.24946022033691406,
+      "double_fault": 0.05769230769230769,
+      "cka": 0.6013654271761576
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.9467418546365914
+    },
+    "diversity": {
+      "disagreement": 0.1282051282051282,
+      "q_statistic": 0.943506369490052,
+      "kl_divergence": 0.20108580589294434,
+      "double_fault": 0.07264957264957266,
+      "cka": 0.6577053864796957
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.968671679197995
+    },
+    "diversity": {
+      "disagreement": 0.11538461538461539,
+      "q_statistic": 0.9447834000363843,
+      "kl_divergence": 0.20112796127796173,
+      "double_fault": 0.0705128205128205,
+      "cka": 0.6290395061175028
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8658795208345273,
+      "precision_macro": 0.915741935483871,
+      "recall_macro": 0.8364661654135338,
+      "auc_roc": 0.9400584795321637
+    },
+    "diversity": {
+      "disagreement": 0.1282051282051282,
+      "q_statistic": 0.930474181081543,
+      "kl_divergence": 0.17141254246234894,
+      "double_fault": 0.06196581196581197,
+      "cka": 0.7058604955673218
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.9314954051796156
+    },
+    "diversity": {
+      "disagreement": 0.16666666666666666,
+      "q_statistic": 0.9276372328441805,
+      "kl_divergence": 0.3079596757888794,
+      "double_fault": 0.08760683760683761,
+      "cka": 0.5028927127520243
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9166666666666666,
+      "f1_macro": 0.8879248411163305,
+      "precision_macro": 0.9158205430932704,
+      "recall_macro": 0.8677944862155389,
+      "auc_roc": 0.9477861319966583
+    },
+    "diversity": {
+      "disagreement": 0.16025641025641027,
+      "q_statistic": 0.9326985036348553,
+      "kl_divergence": 0.19766797125339508,
+      "double_fault": 0.06517094017094018,
+      "cka": 0.7256163756052653
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8582784465137406,
+      "precision_macro": 0.9007056451612903,
+      "recall_macro": 0.8320802005012531,
+      "auc_roc": 0.9500835421888054
+    },
+    "diversity": {
+      "disagreement": 0.21153846153846154,
+      "q_statistic": 0.874029503401756,
+      "kl_divergence": 0.21988438069820404,
+      "double_fault": 0.05982905982905982,
+      "cka": 0.6866687933603922
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8658795208345273,
+      "precision_macro": 0.915741935483871,
+      "recall_macro": 0.8364661654135338,
+      "auc_roc": 0.9607351712614871
+    },
+    "diversity": {
+      "disagreement": 0.14743589743589744,
+      "q_statistic": 0.9524668724792607,
+      "kl_divergence": 0.185019850730896,
+      "double_fault": 0.06944444444444443,
+      "cka": 0.6499817669391632
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8632478632478633,
+      "precision_macro": 0.8847222222222222,
+      "recall_macro": 0.8471177944862156,
+      "auc_roc": 0.9676274018379281
+    },
+    "diversity": {
+      "disagreement": 0.1282051282051282,
+      "q_statistic": 0.9509424868982416,
+      "kl_divergence": 0.1276477575302124,
+      "double_fault": 0.07585470085470085,
+      "cka": 0.7321710586547852
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9440267335004177
+    },
+    "diversity": {
+      "disagreement": 0.1794871794871795,
+      "q_statistic": 0.9049761346548051,
+      "kl_divergence": 0.17837969958782196,
+      "double_fault": 0.060897435897435896,
+      "cka": 0.7391350368658701
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8405632523279583,
+      "precision_macro": 0.8810483870967742,
+      "recall_macro": 0.8157894736842105,
+      "auc_roc": 0.9310776942355888
+    },
+    "diversity": {
+      "disagreement": 0.10897435897435898,
+      "q_statistic": 0.9746832757362461,
+      "kl_divergence": 0.10839343816041946,
+      "double_fault": 0.08547008547008546,
+      "cka": 0.7637835840384165
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.875993640699523,
+      "precision_macro": 0.9203629032258065,
+      "recall_macro": 0.8483709273182958,
+      "auc_roc": 0.9634502923976608
+    },
+    "diversity": {
+      "disagreement": 0.21153846153846154,
+      "q_statistic": 0.8767811400533355,
+      "kl_divergence": 0.3028544485569,
+      "double_fault": 0.06196581196581197,
+      "cka": 0.37934288134177524
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.968671679197995
+    },
+    "diversity": {
+      "disagreement": 0.15384615384615385,
+      "q_statistic": 0.936590610540618,
+      "kl_divergence": 0.17789298295974731,
+      "double_fault": 0.06517094017094016,
+      "cka": 0.6577789882818857
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9619883040935673
+    },
+    "diversity": {
+      "disagreement": 0.19230769230769232,
+      "q_statistic": 0.8954640319084183,
+      "kl_divergence": 0.17165346443653107,
+      "double_fault": 0.061965811965811975,
+      "cka": 0.6706115305423737
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.8782051282051282,
+      "f1_macro": 0.8332489451476793,
+      "precision_macro": 0.8673318551367333,
+      "recall_macro": 0.8114035087719298,
+      "auc_roc": 0.951545530492899
+    },
+    "diversity": {
+      "disagreement": 0.14743589743589744,
+      "q_statistic": 0.9586455829102251,
+      "kl_divergence": 0.17932812869548798,
+      "double_fault": 0.0811965811965812,
+      "cka": 0.6235690911610922
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8803418803418803,
+      "precision_macro": 0.9027777777777777,
+      "recall_macro": 0.8634085213032581,
+      "auc_roc": 0.9617794486215538
+    },
+    "diversity": {
+      "disagreement": 0.15384615384615385,
+      "q_statistic": 0.9462641005358297,
+      "kl_divergence": 0.1951722800731659,
+      "double_fault": 0.06923076923076923,
+      "cka": 0.6811641037464142
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9166666666666666,
+      "f1_macro": 0.8859071729957806,
+      "precision_macro": 0.9249815225424982,
+      "recall_macro": 0.8602756892230576,
+      "auc_roc": 0.9611528822055138
+    },
+    "diversity": {
+      "disagreement": 0.14743589743589744,
+      "q_statistic": 0.9611366687490932,
+      "kl_divergence": 0.1410943567752838,
+      "double_fault": 0.0685897435897436,
+      "cka": 0.7162216126918792
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9557226399331662
+    },
+    "diversity": {
+      "disagreement": 0.16666666666666666,
+      "q_statistic": 0.9406442458911919,
+      "kl_divergence": 0.20949971675872803,
+      "double_fault": 0.06794871794871794,
+      "cka": 0.7038870215415954
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8534401768444322,
+      "precision_macro": 0.8789846517119244,
+      "recall_macro": 0.8352130325814536,
+      "auc_roc": 0.966374269005848
+    },
+    "diversity": {
+      "disagreement": 0.19230769230769232,
+      "q_statistic": 0.9360703953420394,
+      "kl_divergence": 0.22574815154075623,
+      "double_fault": 0.0737179487179487,
+      "cka": 0.5315437838435173
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8534401768444322,
+      "precision_macro": 0.8789846517119244,
+      "recall_macro": 0.8352130325814536,
+      "auc_roc": 0.9573934837092732
+    },
+    "diversity": {
+      "disagreement": 0.14102564102564102,
+      "q_statistic": 0.9623092387896133,
+      "kl_divergence": 0.172026589512825,
+      "double_fault": 0.07820512820512819,
+      "cka": 0.7115052819252015
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9667919799498746
+    },
+    "diversity": {
+      "disagreement": 0.21153846153846154,
+      "q_statistic": 0.935411040395727,
+      "kl_divergence": 0.2599550485610962,
+      "double_fault": 0.07051282051282051,
+      "cka": 0.5852200865745545
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9617794486215538
+    },
+    "diversity": {
+      "disagreement": 0.17307692307692307,
+      "q_statistic": 0.9432341363766694,
+      "kl_divergence": 0.14866100251674652,
+      "double_fault": 0.07692307692307693,
+      "cka": 0.6792727410793304
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.9619883040935673
+    },
+    "diversity": {
+      "disagreement": 0.23076923076923078,
+      "q_statistic": 0.908698908996709,
+      "kl_divergence": 0.31938636302948,
+      "double_fault": 0.07435897435897436,
+      "cka": 0.4114001452922821
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8375,
+      "precision_macro": 0.8904761904761904,
+      "recall_macro": 0.8082706766917294,
+      "auc_roc": 0.9427736006683375
+    },
+    "diversity": {
+      "disagreement": 0.21794871794871795,
+      "q_statistic": 0.935896816926039,
+      "kl_divergence": 0.2357645034790039,
+      "double_fault": 0.08269230769230769,
+      "cka": 0.5430162191390991
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.9532163742690059
+    },
+    "diversity": {
+      "disagreement": 0.22435897435897437,
+      "q_statistic": 0.8910016633136923,
+      "kl_divergence": 0.3288363814353943,
+      "double_fault": 0.06474358974358975,
+      "cka": 0.4774715393781662
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8405632523279583,
+      "precision_macro": 0.8810483870967742,
+      "recall_macro": 0.8157894736842105,
+      "auc_roc": 0.9477861319966583
+    },
+    "diversity": {
+      "disagreement": 0.25,
+      "q_statistic": 0.9282153011112804,
+      "kl_divergence": 0.2755672335624695,
+      "double_fault": 0.08205128205128205,
+      "cka": 0.5908459047476451
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8683544303797468,
+      "precision_macro": 0.9057649667405765,
+      "recall_macro": 0.8439849624060151,
+      "auc_roc": 0.9559314954051795
+    },
+    "diversity": {
+      "disagreement": 0.21794871794871795,
+      "q_statistic": 0.9452094619239566,
+      "kl_divergence": 0.21460406482219696,
+      "double_fault": 0.07820512820512819,
+      "cka": 0.5979080617427825
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9615705931495405
+    },
+    "diversity": {
+      "disagreement": 0.16025641025641027,
+      "q_statistic": 0.9603691598458021,
+      "kl_divergence": 0.14859651029109955,
+      "double_fault": 0.08034188034188033,
+      "cka": 0.6191865126291911
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8582784465137406,
+      "precision_macro": 0.9007056451612903,
+      "recall_macro": 0.8320802005012531,
+      "auc_roc": 0.9534252297410192
+    },
+    "diversity": {
+      "disagreement": 0.23076923076923078,
+      "q_statistic": 0.9205853731364143,
+      "kl_divergence": 0.17973729968070984,
+      "double_fault": 0.07393162393162393,
+      "cka": 0.6483420292536418
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.9621971595655807
+    },
+    "diversity": {
+      "disagreement": 0.24358974358974358,
+      "q_statistic": 0.9353364118981727,
+      "kl_divergence": 0.23747925460338593,
+      "double_fault": 0.07478632478632478,
+      "cka": 0.5905703167120616
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8582784465137406,
+      "precision_macro": 0.9007056451612903,
+      "recall_macro": 0.8320802005012531,
+      "auc_roc": 0.9525898078529658
+    },
+    "diversity": {
+      "disagreement": 0.23717948717948717,
+      "q_statistic": 0.9087249895827246,
+      "kl_divergence": 0.236275777220726,
+      "double_fault": 0.07307692307692307,
+      "cka": 0.6357459863026936
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8683544303797468,
+      "precision_macro": 0.9057649667405765,
+      "recall_macro": 0.8439849624060151,
+      "auc_roc": 0.9603174603174603
+    },
+    "diversity": {
+      "disagreement": 0.24358974358974358,
+      "q_statistic": 0.8984902281354159,
+      "kl_divergence": 0.24277658760547638,
+      "double_fault": 0.06752136752136752,
+      "cka": 0.47430030604203544
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9644945697577276
+    },
+    "diversity": {
+      "disagreement": 0.1794871794871795,
+      "q_statistic": 0.9495727557023622,
+      "kl_divergence": 0.14274142682552338,
+      "double_fault": 0.07777777777777778,
+      "cka": 0.6931406776110332
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9588554720133667
+    },
+    "diversity": {
+      "disagreement": 0.2564102564102564,
+      "q_statistic": 0.8852680296605261,
+      "kl_divergence": 0.2356908917427063,
+      "double_fault": 0.0670940170940171,
+      "cka": 0.4997723350922267
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8728744499375238,
+      "precision_macro": 0.8904156257097433,
+      "recall_macro": 0.8590225563909775,
+      "auc_roc": 0.9626148705096074
+    },
+    "diversity": {
+      "disagreement": 0.20512820512820512,
+      "q_statistic": 0.9167940534740926,
+      "kl_divergence": 0.27733340859413147,
+      "double_fault": 0.06623931623931624,
+      "cka": 0.5473029653231303
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.9571846282372598
+    },
+    "diversity": {
+      "disagreement": 0.23076923076923078,
+      "q_statistic": 0.9318589487974084,
+      "kl_divergence": 0.20050187408924103,
+      "double_fault": 0.07081807081807082,
+      "cka": 0.5664594052802949
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8582784465137406,
+      "precision_macro": 0.9007056451612903,
+      "recall_macro": 0.8320802005012531,
+      "auc_roc": 0.9530075187969925
+    },
+    "diversity": {
+      "disagreement": 0.25,
+      "q_statistic": 0.9275531746585747,
+      "kl_divergence": 0.2143140584230423,
+      "double_fault": 0.07783882783882784,
+      "cka": 0.5980664406503949
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8582784465137406,
+      "precision_macro": 0.9007056451612903,
+      "recall_macro": 0.8320802005012531,
+      "auc_roc": 0.9653299916457811
+    },
+    "diversity": {
+      "disagreement": 0.23076923076923078,
+      "q_statistic": 0.9391538356010553,
+      "kl_divergence": 0.1624561846256256,
+      "double_fault": 0.06868131868131869,
+      "cka": 0.7078382770220438
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8450119805972767,
+      "precision_macro": 0.9064621232690742,
+      "recall_macro": 0.81265664160401,
+      "auc_roc": 0.9565580618212197
+    },
+    "diversity": {
+      "disagreement": 0.28205128205128205,
+      "q_statistic": 0.899220509654066,
+      "kl_divergence": 0.23641860485076904,
+      "double_fault": 0.07112332112332112,
+      "cka": 0.5643683317161742
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8803418803418803,
+      "precision_macro": 0.9027777777777777,
+      "recall_macro": 0.8634085213032581,
+      "auc_roc": 0.9596908939014202
+    },
+    "diversity": {
+      "disagreement": 0.24358974358974358,
+      "q_statistic": 0.9294303908033754,
+      "kl_divergence": 0.20851823687553406,
+      "double_fault": 0.07478632478632477,
+      "cka": 0.5331601628235408
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.9603174603174602
+    },
+    "diversity": {
+      "disagreement": 0.26282051282051283,
+      "q_statistic": 0.923284839568831,
+      "kl_divergence": 0.27615654468536377,
+      "double_fault": 0.07203907203907203,
+      "cka": 0.4893873227494104
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8683544303797468,
+      "precision_macro": 0.9057649667405765,
+      "recall_macro": 0.8439849624060151,
+      "auc_roc": 0.9611528822055138
+    },
+    "diversity": {
+      "disagreement": 0.1794871794871795,
+      "q_statistic": 0.9592985201623033,
+      "kl_divergence": 0.1524348109960556,
+      "double_fault": 0.07142857142857142,
+      "cka": 0.7075994525636945
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.875993640699523,
+      "precision_macro": 0.9203629032258065,
+      "recall_macro": 0.8483709273182958,
+      "auc_roc": 0.9596908939014203
+    },
+    "diversity": {
+      "disagreement": 0.1987179487179487,
+      "q_statistic": 0.9438540075622306,
+      "kl_divergence": 0.15967601537704468,
+      "double_fault": 0.06746031746031747,
+      "cka": 0.6543152417455401
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.9695071010860485
+    },
+    "diversity": {
+      "disagreement": 0.2692307692307692,
+      "q_statistic": 0.918114247224697,
+      "kl_divergence": 0.26943525671958923,
+      "double_fault": 0.06868131868131867,
+      "cka": 0.48648593042578014
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9576023391812866
+    },
+    "diversity": {
+      "disagreement": 0.20512820512820512,
+      "q_statistic": 0.9430164480925919,
+      "kl_divergence": 0.13936367630958557,
+      "double_fault": 0.07722832722832722,
+      "cka": 0.6523756640298026
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8582784465137406,
+      "precision_macro": 0.9007056451612903,
+      "recall_macro": 0.8320802005012531,
+      "auc_roc": 0.9511278195488722
+    },
+    "diversity": {
+      "disagreement": 0.28846153846153844,
+      "q_statistic": 0.9226080217371228,
+      "kl_divergence": 0.25244778394699097,
+      "double_fault": 0.07806776556776558,
+      "cka": 0.596801156444209
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "precision_macro": 0.8865484109386548,
+      "recall_macro": 0.8276942355889725,
+      "auc_roc": 0.9634502923976608
+    },
+    "diversity": {
+      "disagreement": 0.2692307692307692,
+      "q_statistic": 0.9011560476806044,
+      "kl_divergence": 0.24131324887275696,
+      "double_fault": 0.06570512820512821,
+      "cka": 0.5548315995505878
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9697159565580619
+    },
+    "diversity": {
+      "disagreement": 0.22435897435897437,
+      "q_statistic": 0.9402552000172949,
+      "kl_divergence": 0.22406744956970215,
+      "double_fault": 0.07074175824175824,
+      "cka": 0.5969105889754636
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9603174603174603
+    },
+    "diversity": {
+      "disagreement": 0.23717948717948717,
+      "q_statistic": 0.9235975182916908,
+      "kl_divergence": 0.21074779331684113,
+      "double_fault": 0.06501831501831502,
+      "cka": 0.6067597786230701
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8434433541480821,
+      "precision_macro": 0.873191899710704,
+      "recall_macro": 0.8233082706766917,
+      "auc_roc": 0.9672096908939014
+    },
+    "diversity": {
+      "disagreement": 0.24358974358974358,
+      "q_statistic": 0.9264850895773623,
+      "kl_divergence": 0.16775783896446228,
+      "double_fault": 0.0679945054945055,
+      "cka": 0.6790674903563091
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8782337198929527,
+      "precision_macro": 0.9108003857280618,
+      "recall_macro": 0.855889724310777,
+      "auc_roc": 0.9659565580618212
+    },
+    "diversity": {
+      "disagreement": 0.23076923076923078,
+      "q_statistic": 0.9294138451855256,
+      "kl_divergence": 0.2430751472711563,
+      "double_fault": 0.06639194139194139,
+      "cka": 0.549012861081532
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8405632523279583,
+      "precision_macro": 0.8810483870967742,
+      "recall_macro": 0.8157894736842105,
+      "auc_roc": 0.9532163742690059
+    },
+    "diversity": {
+      "disagreement": 0.27564102564102566,
+      "q_statistic": 0.9364482341383142,
+      "kl_divergence": 0.17241160571575165,
+      "double_fault": 0.08127289377289379,
+      "cka": 0.6331802595938955
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.9713868003341688
+    },
+    "diversity": {
+      "disagreement": 0.27564102564102566,
+      "q_statistic": 0.9252664866725907,
+      "kl_divergence": 0.2617090046405792,
+      "double_fault": 0.06524725274725275,
+      "cka": 0.6122607546193259
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9634502923976608
+    },
+    "diversity": {
+      "disagreement": 0.2564102564102564,
+      "q_statistic": 0.921426063962304,
+      "kl_divergence": 0.2530876696109772,
+      "double_fault": 0.06913919413919413,
+      "cka": 0.5479567721486092
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9166666666666666,
+      "f1_macro": 0.8879248411163305,
+      "precision_macro": 0.9158205430932704,
+      "recall_macro": 0.8677944862155389,
+      "auc_roc": 0.9665831244778613
+    },
+    "diversity": {
+      "disagreement": 0.26282051282051283,
+      "q_statistic": 0.9252781958429447,
+      "kl_divergence": 0.18321406841278076,
+      "double_fault": 0.06891025641025642,
+      "cka": 0.637725116951125
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9166666666666666,
+      "f1_macro": 0.8879248411163305,
+      "precision_macro": 0.9158205430932704,
+      "recall_macro": 0.8677944862155389,
+      "auc_roc": 0.9697159565580618
+    },
+    "diversity": {
+      "disagreement": 0.23717948717948717,
+      "q_statistic": 0.9327675658537947,
+      "kl_divergence": 0.22432225942611694,
+      "double_fault": 0.06499287749287748,
+      "cka": 0.5936591455505954
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8782337198929527,
+      "precision_macro": 0.9108003857280618,
+      "recall_macro": 0.855889724310777,
+      "auc_roc": 0.963032581453634
+    },
+    "diversity": {
+      "disagreement": 0.27564102564102566,
+      "q_statistic": 0.908318411871702,
+      "kl_divergence": 0.25512582063674927,
+      "double_fault": 0.06695156695156695,
+      "cka": 0.5640777767532401
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8683544303797468,
+      "precision_macro": 0.9057649667405765,
+      "recall_macro": 0.8439849624060151,
+      "auc_roc": 0.967000835421888
+    },
+    "diversity": {
+      "disagreement": 0.2948717948717949,
+      "q_statistic": 0.9209496741987235,
+      "kl_divergence": 0.2462671548128128,
+      "double_fault": 0.06944444444444445,
+      "cka": 0.6214401192135282
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8582784465137406,
+      "precision_macro": 0.9007056451612903,
+      "recall_macro": 0.8320802005012531,
+      "auc_roc": 0.9571846282372597
+    },
+    "diversity": {
+      "disagreement": 0.24358974358974358,
+      "q_statistic": 0.9310287266781003,
+      "kl_divergence": 0.17962363362312317,
+      "double_fault": 0.06641737891737891,
+      "cka": 0.6782470320661863
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8782337198929527,
+      "precision_macro": 0.9108003857280618,
+      "recall_macro": 0.855889724310777,
+      "auc_roc": 0.9690893901420217
+    },
+    "diversity": {
+      "disagreement": 0.2948717948717949,
+      "q_statistic": 0.9062917688890388,
+      "kl_divergence": 0.31046661734580994,
+      "double_fault": 0.06962250712250713,
+      "cka": 0.5003388242589103
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9584377610693399
+    },
+    "diversity": {
+      "disagreement": 0.2692307692307692,
+      "q_statistic": 0.9249591070876251,
+      "kl_divergence": 0.242441788315773,
+      "double_fault": 0.0692663817663818,
+      "cka": 0.5717272957166036
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8683544303797468,
+      "precision_macro": 0.9057649667405765,
+      "recall_macro": 0.8439849624060151,
+      "auc_roc": 0.9609440267335004
+    },
+    "diversity": {
+      "disagreement": 0.2692307692307692,
+      "q_statistic": 0.9392551502656832,
+      "kl_divergence": 0.22585532069206238,
+      "double_fault": 0.07407407407407408,
+      "cka": 0.59745661334859
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9632414369256475
+    },
+    "diversity": {
+      "disagreement": 0.28846153846153844,
+      "q_statistic": 0.9075852956042278,
+      "kl_divergence": 0.30108192563056946,
+      "double_fault": 0.07051282051282054,
+      "cka": 0.5291212474306425
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8683544303797468,
+      "precision_macro": 0.9057649667405765,
+      "recall_macro": 0.8439849624060151,
+      "auc_roc": 0.9617794486215538
+    },
+    "diversity": {
+      "disagreement": 0.21153846153846154,
+      "q_statistic": 0.9507378567171548,
+      "kl_divergence": 0.16345353424549103,
+      "double_fault": 0.07353988603988604,
+      "cka": 0.6650562898980247
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8582784465137406,
+      "precision_macro": 0.9007056451612903,
+      "recall_macro": 0.8320802005012531,
+      "auc_roc": 0.9573934837092732
+    },
+    "diversity": {
+      "disagreement": 0.24358974358974358,
+      "q_statistic": 0.9437586656909003,
+      "kl_divergence": 0.1975345015525818,
+      "double_fault": 0.07282763532763532,
+      "cka": 0.6568058994081285
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8706825089803814,
+      "precision_macro": 0.8974025974025974,
+      "recall_macro": 0.8515037593984962,
+      "auc_roc": 0.968671679197995
+    },
+    "diversity": {
+      "disagreement": 0.28205128205128205,
+      "q_statistic": 0.9325114946681907,
+      "kl_divergence": 0.23601391911506653,
+      "double_fault": 0.0735042735042735,
+      "cka": 0.5465976191891564
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9703425229741018
+    },
+    "diversity": {
+      "disagreement": 0.2692307692307692,
+      "q_statistic": 0.9337476410817214,
+      "kl_divergence": 0.19103577733039856,
+      "double_fault": 0.06908831908831908,
+      "cka": 0.596594645248519
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8683544303797468,
+      "precision_macro": 0.9057649667405765,
+      "recall_macro": 0.8439849624060151,
+      "auc_roc": 0.9592731829573935
+    },
+    "diversity": {
+      "disagreement": 0.2692307692307692,
+      "q_statistic": 0.9277308664785513,
+      "kl_divergence": 0.20796534419059753,
+      "double_fault": 0.06951566951566951,
+      "cka": 0.6664625353283352
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8632478632478633,
+      "precision_macro": 0.8847222222222222,
+      "recall_macro": 0.8471177944862156,
+      "auc_roc": 0.9680451127819549
+    },
+    "diversity": {
+      "disagreement": 0.2948717948717949,
+      "q_statistic": 0.912238606117264,
+      "kl_divergence": 0.2405185103416443,
+      "double_fault": 0.07065527065527068,
+      "cka": 0.5407764126857122
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8534401768444322,
+      "precision_macro": 0.8789846517119244,
+      "recall_macro": 0.8352130325814536,
+      "auc_roc": 0.9659565580618211
+    },
+    "diversity": {
+      "disagreement": 0.28205128205128205,
+      "q_statistic": 0.9310657602914322,
+      "kl_divergence": 0.19741278886795044,
+      "double_fault": 0.06923076923076923,
+      "cka": 0.689507355954912
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8782337198929527,
+      "precision_macro": 0.9108003857280618,
+      "recall_macro": 0.855889724310777,
+      "auc_roc": 0.9657477025898078
+    },
+    "diversity": {
+      "disagreement": 0.25,
+      "q_statistic": 0.9311176230315964,
+      "kl_divergence": 0.2196016162633896,
+      "double_fault": 0.06495726495726495,
+      "cka": 0.6273601535293791
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9621971595655806
+    },
+    "diversity": {
+      "disagreement": 0.28846153846153844,
+      "q_statistic": 0.9275396741712749,
+      "kl_divergence": 0.2309730499982834,
+      "double_fault": 0.07934472934472935,
+      "cka": 0.5197253574927648
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.875993640699523,
+      "precision_macro": 0.9203629032258065,
+      "recall_macro": 0.8483709273182958,
+      "auc_roc": 0.9563492063492063
+    },
+    "diversity": {
+      "disagreement": 0.28846153846153844,
+      "q_statistic": 0.905484564181495,
+      "kl_divergence": 0.22522491216659546,
+      "double_fault": 0.0678062678062678,
+      "cka": 0.5458628429306878
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "precision_macro": 0.8919961427193828,
+      "recall_macro": 0.8395989974937343,
+      "auc_roc": 0.9705513784461153
+    },
+    "diversity": {
+      "disagreement": 0.2692307692307692,
+      "q_statistic": 0.9372595768901841,
+      "kl_divergence": 0.2114354521036148,
+      "double_fault": 0.0670940170940171,
+      "cka": 0.607059817843967
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8632478632478633,
+      "precision_macro": 0.8847222222222222,
+      "recall_macro": 0.8471177944862156,
+      "auc_roc": 0.9695071010860484
+    },
+    "diversity": {
+      "disagreement": 0.2564102564102564,
+      "q_statistic": 0.9381177894173405,
+      "kl_divergence": 0.19398118555545807,
+      "double_fault": 0.06994301994301994,
+      "cka": 0.6909030715624491
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "breastmnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9535256410256411,
+      "f1_macro": 0.9492562006645822,
+      "precision_macro": 0.962685190522857,
+      "recall_macro": 0.9397435897435897,
+      "auc_roc": 0.9936116589962743
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "step": 1,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9583333333333334,
+      "f1_macro": 0.954551566491865,
+      "precision_macro": 0.9674258109040718,
+      "recall_macro": 0.9452991452991453,
+      "auc_roc": 0.9943567828183213
+    },
+    "diversity": {
+      "disagreement": 0.04807692307692308,
+      "q_statistic": 0.9604802874160915,
+      "kl_divergence": 0.09720928966999054,
+      "double_fault": 0.028846153846153848,
+      "cka": 0.8584253787994385
+    },
+    "n_models": 2,
+    "method": "average",
+    "step": 2,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9551282051282052,
+      "f1_macro": 0.9509560648080573,
+      "precision_macro": 0.9651442307692308,
+      "recall_macro": 0.941025641025641,
+      "auc_roc": 0.9945211483673022
+    },
+    "diversity": {
+      "disagreement": 0.060897435897435896,
+      "q_statistic": 0.9721997992857005,
+      "kl_divergence": 0.06584572046995163,
+      "double_fault": 0.032051282051282055,
+      "cka": 0.8722169399261475
+    },
+    "n_models": 3,
+    "method": "average",
+    "step": 3,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9551282051282052,
+      "f1_macro": 0.9509560648080573,
+      "precision_macro": 0.9651442307692308,
+      "recall_macro": 0.941025641025641,
+      "auc_roc": 0.994488275257506
+    },
+    "diversity": {
+      "disagreement": 0.06570512820512821,
+      "q_statistic": 0.9769258886006428,
+      "kl_divergence": 0.0611269474029541,
+      "double_fault": 0.03472222222222222,
+      "cka": 0.881705641746521
+    },
+    "n_models": 4,
+    "method": "average",
+    "step": 4,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9551282051282052,
+      "f1_macro": 0.9509560648080573,
+      "precision_macro": 0.9651442307692308,
+      "recall_macro": 0.941025641025641,
+      "auc_roc": 0.9953539338154722
+    },
+    "diversity": {
+      "disagreement": 0.07211538461538461,
+      "q_statistic": 0.9782178128331674,
+      "kl_divergence": 0.05882496386766434,
+      "double_fault": 0.03461538461538462,
+      "cka": 0.8773333668708801
+    },
+    "n_models": 5,
+    "method": "average",
+    "step": 5,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9535256410256411,
+      "f1_macro": 0.9491523994975933,
+      "precision_macro": 0.9640113995759914,
+      "recall_macro": 0.9388888888888889,
+      "auc_roc": 0.9958799035722113
+    },
+    "diversity": {
+      "disagreement": 0.09455128205128205,
+      "q_statistic": 0.974978685859478,
+      "kl_divergence": 0.07279212772846222,
+      "double_fault": 0.03664529914529915,
+      "cka": 0.8713856498400371
+    },
+    "n_models": 6,
+    "method": "average",
+    "step": 6,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9503205128205128,
+      "f1_macro": 0.9455330267970525,
+      "precision_macro": 0.9617614529367251,
+      "recall_macro": 0.9346153846153846,
+      "auc_roc": 0.9950909489371028
+    },
+    "diversity": {
+      "disagreement": 0.11378205128205128,
+      "q_statistic": 0.9724483867372558,
+      "kl_divergence": 0.08426662534475327,
+      "double_fault": 0.03762210012210011,
+      "cka": 0.8390965518497285
+    },
+    "n_models": 7,
+    "method": "average",
+    "step": 7,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9487179487179487,
+      "f1_macro": 0.9437172332149502,
+      "precision_macro": 0.9606442577030813,
+      "recall_macro": 0.9324786324786325,
+      "auc_roc": 0.9950032873109795
+    },
+    "diversity": {
+      "disagreement": 0.12179487179487179,
+      "q_statistic": 0.9743065097653494,
+      "kl_divergence": 0.08126707375049591,
+      "double_fault": 0.03954899267399268,
+      "cka": 0.8365619948932103
+    },
+    "n_models": 8,
+    "method": "average",
+    "step": 8,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9471153846153846,
+      "f1_macro": 0.9418973101547091,
+      "precision_macro": 0.9595321952189837,
+      "recall_macro": 0.9303418803418804,
+      "auc_roc": 0.9948937102783256
+    },
+    "diversity": {
+      "disagreement": 0.12179487179487179,
+      "q_statistic": 0.977238996494183,
+      "kl_divergence": 0.07651452720165253,
+      "double_fault": 0.0410434472934473,
+      "cka": 0.8383005741569731
+    },
+    "n_models": 9,
+    "method": "average",
+    "step": 9,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9455128205128205,
+      "f1_macro": 0.9400732137207937,
+      "precision_macro": 0.9584252264088968,
+      "recall_macro": 0.9282051282051282,
+      "auc_roc": 0.9948827525750603
+    },
+    "diversity": {
+      "disagreement": 0.12179487179487179,
+      "q_statistic": 0.9785074467267809,
+      "kl_divergence": 0.0729154646396637,
+      "double_fault": 0.042414529914529916,
+      "cka": 0.846617129113939
+    },
+    "n_models": 10,
+    "method": "average",
+    "step": 10,
+    "dataset": "pneumoniamnist",
+    "selection": "greedy"
+  },
+  {
+    "performance": {
+      "accuracy": 0.9358974358974359,
+      "f1_macro": 0.9290384943424119,
+      "precision_macro": 0.9518882319282853,
+      "recall_macro": 0.9153846153846155,
+      "auc_roc": 0.9899243918474687
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.907051282051282,
+      "f1_macro": 0.8949226552701259,
+      "precision_macro": 0.9332896659444752,
+      "recall_macro": 0.8769230769230769,
+      "auc_roc": 0.9880341880341881
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9166666666666666,
+      "f1_macro": 0.9064737418573816,
+      "precision_macro": 0.9393280632411067,
+      "recall_macro": 0.8897435897435897,
+      "auc_roc": 0.9877383300460223
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9487179487179487,
+      "f1_macro": 0.9437172332149502,
+      "precision_macro": 0.9606442577030813,
+      "recall_macro": 0.9324786324786325,
+      "auc_roc": 0.9914201183431953
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9182129017551858,
+      "precision_macro": 0.9422680412371134,
+      "recall_macro": 0.9042735042735043,
+      "auc_roc": 0.986330265176419
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9455128205128205,
+      "f1_macro": 0.9400732137207937,
+      "precision_macro": 0.9584252264088968,
+      "recall_macro": 0.9282051282051282,
+      "auc_roc": 0.9896011396011397
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.8958333333333334,
+      "f1_macro": 0.8808933002481389,
+      "precision_macro": 0.9285714285714286,
+      "recall_macro": 0.8611111111111112,
+      "auc_roc": 0.9860618014464169
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9214743589743589,
+      "f1_macro": 0.9123834085536213,
+      "precision_macro": 0.9406860062032476,
+      "recall_macro": 0.897008547008547,
+      "auc_roc": 0.9865932500547886
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9246794871794872,
+      "f1_macro": 0.9159595959595959,
+      "precision_macro": 0.9444809341361065,
+      "recall_macro": 0.9004273504273504,
+      "auc_roc": 0.991677624369932
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9214743589743589,
+      "f1_macro": 0.9127812943032287,
+      "precision_macro": 0.9374331293653752,
+      "recall_macro": 0.8987179487179487,
+      "auc_roc": 0.9872452333990795
+    },
+    "diversity": {
+      "disagreement": 0.0,
+      "q_statistic": 0.0,
+      "kl_divergence": 0.0,
+      "double_fault": 0.0
+    },
+    "n_models": 1,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 1,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9391025641025641,
+      "f1_macro": 0.9327342047930284,
+      "precision_macro": 0.9540475174277991,
+      "recall_macro": 0.9196581196581197,
+      "auc_roc": 0.9939951786105632
+    },
+    "diversity": {
+      "disagreement": 0.022435897435897436,
+      "q_statistic": 0.9951458928860364,
+      "kl_divergence": 0.04349897801876068,
+      "double_fault": 0.05128205128205128,
+      "cka": 0.9410591125488281
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9551282051282052,
+      "f1_macro": 0.9509560648080573,
+      "precision_macro": 0.9651442307692308,
+      "recall_macro": 0.941025641025641,
+      "auc_roc": 0.9947841332456717
+    },
+    "diversity": {
+      "disagreement": 0.02564102564102564,
+      "q_statistic": 0.990909090909091,
+      "kl_divergence": 0.03220294788479805,
+      "double_fault": 0.038461538461538464,
+      "cka": 0.8977797627449036
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9178420956219088,
+      "precision_macro": 0.9455251030802814,
+      "recall_macro": 0.9025641025641026,
+      "auc_roc": 0.9872781065088757
+    },
+    "diversity": {
+      "disagreement": 0.03205128205128205,
+      "q_statistic": 0.9909645358030269,
+      "kl_divergence": 0.0711575597524643,
+      "double_fault": 0.0625,
+      "cka": 0.920842170715332
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9391025641025641,
+      "f1_macro": 0.9328796748151587,
+      "precision_macro": 0.9525471698113208,
+      "recall_macro": 0.9205128205128206,
+      "auc_roc": 0.992515888669735
+    },
+    "diversity": {
+      "disagreement": 0.017628205128205128,
+      "q_statistic": 0.9968032880465807,
+      "kl_divergence": 0.02338157221674919,
+      "double_fault": 0.04807692307692308,
+      "cka": 0.9360578656196594
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9375,
+      "f1_macro": 0.9308885714529133,
+      "precision_macro": 0.9529654418145722,
+      "recall_macro": 0.9175213675213676,
+      "auc_roc": 0.994236248082402
+    },
+    "diversity": {
+      "disagreement": 0.03685897435897436,
+      "q_statistic": 0.9845644983461963,
+      "kl_divergence": 0.07533477246761322,
+      "double_fault": 0.04006410256410257,
+      "cka": 0.8272863030433655
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9375,
+      "f1_macro": 0.9308885714529133,
+      "precision_macro": 0.9529654418145722,
+      "recall_macro": 0.9175213675213676,
+      "auc_roc": 0.992965154503616
+    },
+    "diversity": {
+      "disagreement": 0.046474358974358976,
+      "q_statistic": 0.981516206804179,
+      "kl_divergence": 0.07403051853179932,
+      "double_fault": 0.041666666666666664,
+      "cka": 0.823427677154541
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9166666666666666,
+      "f1_macro": 0.9064737418573816,
+      "precision_macro": 0.9393280632411067,
+      "recall_macro": 0.8897435897435897,
+      "auc_roc": 0.9841003725619111
+    },
+    "diversity": {
+      "disagreement": 0.04006410256410257,
+      "q_statistic": 0.9886874064215605,
+      "kl_divergence": 0.08745067566633224,
+      "double_fault": 0.06891025641025642,
+      "cka": 0.8770624995231628
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9391025641025641,
+      "f1_macro": 0.9327342047930284,
+      "precision_macro": 0.9540475174277991,
+      "recall_macro": 0.9196581196581197,
+      "auc_roc": 0.9880999342537804
+    },
+    "diversity": {
+      "disagreement": 0.03205128205128205,
+      "q_statistic": 0.9942741663859885,
+      "kl_divergence": 0.061863578855991364,
+      "double_fault": 0.049679487179487176,
+      "cka": 0.8885661959648132
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9407051282051282,
+      "f1_macro": 0.9345754402867709,
+      "precision_macro": 0.955134496009459,
+      "recall_macro": 0.9217948717948719,
+      "auc_roc": 0.9953539338154722
+    },
+    "diversity": {
+      "disagreement": 0.04807692307692308,
+      "q_statistic": 0.9716258819996998,
+      "kl_divergence": 0.07559671252965927,
+      "double_fault": 0.03685897435897436,
+      "cka": 0.8333747982978821
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9908010081087005
+    },
+    "diversity": {
+      "disagreement": 0.04006410256410257,
+      "q_statistic": 0.9836448598130841,
+      "kl_divergence": 0.07759032398462296,
+      "double_fault": 0.052884615384615384,
+      "cka": 0.8117278218269348
+    },
+    "n_models": 2,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 2,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9118589743589743,
+      "f1_macro": 0.9007217344769234,
+      "precision_macro": 0.9362894877966652,
+      "recall_macro": 0.8833333333333333,
+      "auc_roc": 0.9918365110672803
+    },
+    "diversity": {
+      "disagreement": 0.07051282051282051,
+      "q_statistic": 0.987899884914817,
+      "kl_divergence": 0.08535272628068924,
+      "double_fault": 0.06517094017094018,
+      "cka": 0.8809396028518677
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9905435020819637
+    },
+    "diversity": {
+      "disagreement": 0.046474358974358976,
+      "q_statistic": 0.9918755121785314,
+      "kl_divergence": 0.05229886248707771,
+      "double_fault": 0.060897435897435896,
+      "cka": 0.9242838223775228
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9890532544378697
+    },
+    "diversity": {
+      "disagreement": 0.049679487179487176,
+      "q_statistic": 0.9902310470006376,
+      "kl_divergence": 0.057915788143873215,
+      "double_fault": 0.05555555555555556,
+      "cka": 0.8537540237108866
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9246794871794872,
+      "f1_macro": 0.9159595959595959,
+      "precision_macro": 0.9444809341361065,
+      "recall_macro": 0.9004273504273504,
+      "auc_roc": 0.990554459785229
+    },
+    "diversity": {
+      "disagreement": 0.04326923076923077,
+      "q_statistic": 0.9933970770521604,
+      "kl_divergence": 0.044687747955322266,
+      "double_fault": 0.06196581196581197,
+      "cka": 0.9241008162498474
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9917598071444225
+    },
+    "diversity": {
+      "disagreement": 0.05608974358974359,
+      "q_statistic": 0.987773322130774,
+      "kl_divergence": 0.05633120238780975,
+      "double_fault": 0.0592948717948718,
+      "cka": 0.9205223321914673
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9198717948717948,
+      "f1_macro": 0.9102829537612146,
+      "precision_macro": 0.9413757548976285,
+      "recall_macro": 0.894017094017094,
+      "auc_roc": 0.9924337058952443
+    },
+    "diversity": {
+      "disagreement": 0.06891025641025642,
+      "q_statistic": 0.9869157222084386,
+      "kl_divergence": 0.07041160017251968,
+      "double_fault": 0.0592948717948718,
+      "cka": 0.9066694378852844
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9407051282051282,
+      "f1_macro": 0.9345754402867709,
+      "precision_macro": 0.955134496009459,
+      "recall_macro": 0.9217948717948719,
+      "auc_roc": 0.993348674117905
+    },
+    "diversity": {
+      "disagreement": 0.028846153846153848,
+      "q_statistic": 0.9966715790284079,
+      "kl_divergence": 0.03574930131435394,
+      "double_fault": 0.05021367521367522,
+      "cka": 0.9385344386100769
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9178420956219088,
+      "precision_macro": 0.9455251030802814,
+      "recall_macro": 0.9025641025641026,
+      "auc_roc": 0.9904558404558405
+    },
+    "diversity": {
+      "disagreement": 0.052884615384615384,
+      "q_statistic": 0.9879081719017355,
+      "kl_divergence": 0.053793665021657944,
+      "double_fault": 0.057158119658119656,
+      "cka": 0.8992473483085632
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9230769230769231,
+      "f1_macro": 0.9140722720126688,
+      "precision_macro": 0.9434413429631076,
+      "recall_macro": 0.8982905982905983,
+      "auc_roc": 0.9891847468770545
+    },
+    "diversity": {
+      "disagreement": 0.05448717948717949,
+      "q_statistic": 0.9879664021798984,
+      "kl_divergence": 0.05869247391819954,
+      "double_fault": 0.05876068376068375,
+      "cka": 0.8510163823763529
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9407051282051282,
+      "f1_macro": 0.9345754402867709,
+      "precision_macro": 0.955134496009459,
+      "recall_macro": 0.9217948717948719,
+      "auc_roc": 0.993348674117905
+    },
+    "diversity": {
+      "disagreement": 0.028846153846153848,
+      "q_statistic": 0.9966715790284079,
+      "kl_divergence": 0.03574930131435394,
+      "double_fault": 0.05021367521367521,
+      "cka": 0.9385342399279276
+    },
+    "n_models": 3,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 3,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9439102564102564,
+      "f1_macro": 0.9382448996903763,
+      "precision_macro": 0.957323312515437,
+      "recall_macro": 0.9260683760683761,
+      "auc_roc": 0.9955073416611878
+    },
+    "diversity": {
+      "disagreement": 0.09294871794871795,
+      "q_statistic": 0.9788996201105699,
+      "kl_divergence": 0.08131591975688934,
+      "double_fault": 0.043002136752136745,
+      "cka": 0.8513202865918478
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9936993206223975
+    },
+    "diversity": {
+      "disagreement": 0.06891025641025642,
+      "q_statistic": 0.9891583805978134,
+      "kl_divergence": 0.05785512924194336,
+      "double_fault": 0.05288461538461539,
+      "cka": 0.888813982407252
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9925706771860618
+    },
+    "diversity": {
+      "disagreement": 0.05128205128205128,
+      "q_statistic": 0.9934990668212381,
+      "kl_divergence": 0.04126772657036781,
+      "double_fault": 0.05902777777777778,
+      "cka": 0.9049449066321055
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9950142450142451
+    },
+    "diversity": {
+      "disagreement": 0.08653846153846154,
+      "q_statistic": 0.9746769870165947,
+      "kl_divergence": 0.0782013088464737,
+      "double_fault": 0.04834401709401709,
+      "cka": 0.8893779416879019
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9913982029366646
+    },
+    "diversity": {
+      "disagreement": 0.07532051282051282,
+      "q_statistic": 0.9887460168127475,
+      "kl_divergence": 0.0784832015633583,
+      "double_fault": 0.05422008547008547,
+      "cka": 0.8862466812133789
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9230769230769231,
+      "f1_macro": 0.9140722720126688,
+      "precision_macro": 0.9434413429631076,
+      "recall_macro": 0.8982905982905983,
+      "auc_roc": 0.990609248301556
+    },
+    "diversity": {
+      "disagreement": 0.0641025641025641,
+      "q_statistic": 0.9902889772251283,
+      "kl_divergence": 0.061917196959257126,
+      "double_fault": 0.06677350427350427,
+      "cka": 0.9121216535568237
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9375,
+      "f1_macro": 0.9308885714529133,
+      "precision_macro": 0.9529654418145722,
+      "recall_macro": 0.9175213675213676,
+      "auc_roc": 0.9910037256191102
+    },
+    "diversity": {
+      "disagreement": 0.07532051282051282,
+      "q_statistic": 0.9803928860110912,
+      "kl_divergence": 0.08227594941854477,
+      "double_fault": 0.048344017094017096,
+      "cka": 0.8125364581743876
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9920666228358536
+    },
+    "diversity": {
+      "disagreement": 0.08814102564102565,
+      "q_statistic": 0.9746653197317571,
+      "kl_divergence": 0.09448519349098206,
+      "double_fault": 0.04994658119658119,
+      "cka": 0.806032399336497
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9178420956219088,
+      "precision_macro": 0.9455251030802814,
+      "recall_macro": 0.9025641025641026,
+      "auc_roc": 0.9907188253342099
+    },
+    "diversity": {
+      "disagreement": 0.0673076923076923,
+      "q_statistic": 0.9915281424984724,
+      "kl_divergence": 0.06933244317770004,
+      "double_fault": 0.06143162393162393,
+      "cka": 0.8477081855138143
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9178420956219088,
+      "precision_macro": 0.9455251030802814,
+      "recall_macro": 0.9025641025641026,
+      "auc_roc": 0.9898531667762437
+    },
+    "diversity": {
+      "disagreement": 0.08974358974358974,
+      "q_statistic": 0.9773630726677397,
+      "kl_divergence": 0.0912756398320198,
+      "double_fault": 0.055288461538461536,
+      "cka": 0.8113790253798167
+    },
+    "n_models": 4,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 4,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9439102564102564,
+      "f1_macro": 0.9382448996903763,
+      "precision_macro": 0.957323312515437,
+      "recall_macro": 0.9260683760683761,
+      "auc_roc": 0.9943458251150559
+    },
+    "diversity": {
+      "disagreement": 0.09134615384615384,
+      "q_statistic": 0.9806420884133444,
+      "kl_divergence": 0.08641795814037323,
+      "double_fault": 0.04407051282051282,
+      "cka": 0.8826678097248077
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9358974358974359,
+      "f1_macro": 0.9290384943424119,
+      "precision_macro": 0.9518882319282853,
+      "recall_macro": 0.9153846153846155,
+      "auc_roc": 0.9945101906640368
+    },
+    "diversity": {
+      "disagreement": 0.09134615384615384,
+      "q_statistic": 0.983469769468112,
+      "kl_divergence": 0.08802194148302078,
+      "double_fault": 0.04471153846153846,
+      "cka": 0.8505898833274841
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.993184308568924
+    },
+    "diversity": {
+      "disagreement": 0.0625,
+      "q_statistic": 0.9924633327241686,
+      "kl_divergence": 0.05108407139778137,
+      "double_fault": 0.05592948717948718,
+      "cka": 0.8798318326473236
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9278846153846154,
+      "f1_macro": 0.9197198198842114,
+      "precision_macro": 0.9465738848651197,
+      "recall_macro": 0.9047008547008547,
+      "auc_roc": 0.9919406092483016
+    },
+    "diversity": {
+      "disagreement": 0.08974358974358974,
+      "q_statistic": 0.9847897775144945,
+      "kl_divergence": 0.07285691052675247,
+      "double_fault": 0.05881410256410256,
+      "cka": 0.8680174350738525
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9278846153846154,
+      "f1_macro": 0.9197198198842114,
+      "precision_macro": 0.9465738848651197,
+      "recall_macro": 0.9047008547008547,
+      "auc_roc": 0.9910585141354373
+    },
+    "diversity": {
+      "disagreement": 0.09134615384615384,
+      "q_statistic": 0.9828076422201573,
+      "kl_divergence": 0.08505355566740036,
+      "double_fault": 0.05769230769230769,
+      "cka": 0.8990482151508331
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9916392724085031
+    },
+    "diversity": {
+      "disagreement": 0.06570512820512821,
+      "q_statistic": 0.9918159470105603,
+      "kl_divergence": 0.04976341873407364,
+      "double_fault": 0.06121794871794872,
+      "cka": 0.8978441774845123
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9391025641025641,
+      "f1_macro": 0.9327342047930284,
+      "precision_macro": 0.9540475174277991,
+      "recall_macro": 0.9196581196581197,
+      "auc_roc": 0.9949265833881218
+    },
+    "diversity": {
+      "disagreement": 0.0673076923076923,
+      "q_statistic": 0.987161961094127,
+      "kl_divergence": 0.0566236786544323,
+      "double_fault": 0.04599358974358975,
+      "cka": 0.8660764098167419
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9326923076923077,
+      "f1_macro": 0.9253248233416913,
+      "precision_macro": 0.94974826180772,
+      "recall_macro": 0.9111111111111111,
+      "auc_roc": 0.993019943019943
+    },
+    "diversity": {
+      "disagreement": 0.057692307692307696,
+      "q_statistic": 0.9946056718073987,
+      "kl_divergence": 0.052558012306690216,
+      "double_fault": 0.057371794871794876,
+      "cka": 0.9120536804199219
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9921542844619768
+    },
+    "diversity": {
+      "disagreement": 0.11217948717948718,
+      "q_statistic": 0.9719426069404579,
+      "kl_divergence": 0.11243559420108795,
+      "double_fault": 0.052564102564102565,
+      "cka": 0.8246245086193085
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9178420956219088,
+      "precision_macro": 0.9455251030802814,
+      "recall_macro": 0.9025641025641026,
+      "auc_roc": 0.9943019943019942
+    },
+    "diversity": {
+      "disagreement": 0.08814102564102565,
+      "q_statistic": 0.986014177505359,
+      "kl_divergence": 0.07208812236785889,
+      "double_fault": 0.05448717948717948,
+      "cka": 0.8790061771869659
+    },
+    "n_models": 5,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 5,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9930528161297393
+    },
+    "diversity": {
+      "disagreement": 0.11057692307692307,
+      "q_statistic": 0.9763959712085445,
+      "kl_divergence": 0.07701437920331955,
+      "double_fault": 0.0483974358974359,
+      "cka": 0.827802590529124
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9945759368836291
+    },
+    "diversity": {
+      "disagreement": 0.11378205128205128,
+      "q_statistic": 0.9720045581910578,
+      "kl_divergence": 0.08221226185560226,
+      "double_fault": 0.04561965811965812,
+      "cka": 0.8425401329994202
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9927021696252465
+    },
+    "diversity": {
+      "disagreement": 0.07371794871794872,
+      "q_statistic": 0.9916874742717877,
+      "kl_divergence": 0.05197463929653168,
+      "double_fault": 0.0610042735042735,
+      "cka": 0.9081257303555806
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9909927679158449
+    },
+    "diversity": {
+      "disagreement": 0.09615384615384616,
+      "q_statistic": 0.9826386438035433,
+      "kl_divergence": 0.06894897669553757,
+      "double_fault": 0.055021367521367534,
+      "cka": 0.8404105067253113
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9326923076923077,
+      "f1_macro": 0.9253248233416913,
+      "precision_macro": 0.94974826180772,
+      "recall_macro": 0.9111111111111111,
+      "auc_roc": 0.994291036598729
+    },
+    "diversity": {
+      "disagreement": 0.09455128205128205,
+      "q_statistic": 0.9858759917291543,
+      "kl_divergence": 0.07240065932273865,
+      "double_fault": 0.05096153846153847,
+      "cka": 0.840248699982961
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9391025641025641,
+      "f1_macro": 0.9327342047930284,
+      "precision_macro": 0.9540475174277991,
+      "recall_macro": 0.9196581196581197,
+      "auc_roc": 0.9957593688362919
+    },
+    "diversity": {
+      "disagreement": 0.08974358974358974,
+      "q_statistic": 0.9826904324157336,
+      "kl_divergence": 0.06613614410161972,
+      "double_fault": 0.043162393162393155,
+      "cka": 0.8773838798205058
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9178420956219088,
+      "precision_macro": 0.9455251030802814,
+      "recall_macro": 0.9025641025641026,
+      "auc_roc": 0.9910804295419681
+    },
+    "diversity": {
+      "disagreement": 0.09615384615384616,
+      "q_statistic": 0.9835293080024796,
+      "kl_divergence": 0.08398686349391937,
+      "double_fault": 0.05438034188034189,
+      "cka": 0.8364508668581645
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9391025641025641,
+      "f1_macro": 0.9327342047930284,
+      "precision_macro": 0.9540475174277991,
+      "recall_macro": 0.9196581196581197,
+      "auc_roc": 0.9925925925925926
+    },
+    "diversity": {
+      "disagreement": 0.10256410256410256,
+      "q_statistic": 0.9822654328221438,
+      "kl_divergence": 0.08047489821910858,
+      "double_fault": 0.049358974358974364,
+      "cka": 0.8303220828374227
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9178420956219088,
+      "precision_macro": 0.9455251030802814,
+      "recall_macro": 0.9025641025641026,
+      "auc_roc": 0.9948498794652642
+    },
+    "diversity": {
+      "disagreement": 0.10576923076923077,
+      "q_statistic": 0.9802282308192769,
+      "kl_divergence": 0.07884372025728226,
+      "double_fault": 0.05170940170940171,
+      "cka": 0.874325676759084
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9919022572868725
+    },
+    "diversity": {
+      "disagreement": 0.10576923076923077,
+      "q_statistic": 0.9861038717271664,
+      "kl_divergence": 0.07978621125221252,
+      "double_fault": 0.053311965811965824,
+      "cka": 0.8712026874224345
+    },
+    "n_models": 6,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 6,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9920885382423844
+    },
+    "diversity": {
+      "disagreement": 0.09615384615384616,
+      "q_statistic": 0.9859197814661023,
+      "kl_divergence": 0.07866936922073364,
+      "double_fault": 0.05471611721611722,
+      "cka": 0.8548745172364371
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9358974358974359,
+      "f1_macro": 0.9290384943424119,
+      "precision_macro": 0.9518882319282853,
+      "recall_macro": 0.9153846153846155,
+      "auc_roc": 0.9936883629191321
+    },
+    "diversity": {
+      "disagreement": 0.10576923076923077,
+      "q_statistic": 0.9806386045027773,
+      "kl_divergence": 0.07043162733316422,
+      "double_fault": 0.048992673992674,
+      "cka": 0.8734863911356244
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9326923076923077,
+      "f1_macro": 0.9253248233416913,
+      "precision_macro": 0.94974826180772,
+      "recall_macro": 0.9111111111111111,
+      "auc_roc": 0.9918036379574842
+    },
+    "diversity": {
+      "disagreement": 0.09294871794871795,
+      "q_statistic": 0.9853140825860395,
+      "kl_divergence": 0.06858689337968826,
+      "double_fault": 0.05242673992673993,
+      "cka": 0.8551650274367559
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9926802542187158
+    },
+    "diversity": {
+      "disagreement": 0.11057692307692307,
+      "q_statistic": 0.9805210390326938,
+      "kl_divergence": 0.07941626012325287,
+      "double_fault": 0.053495115995116006,
+      "cka": 0.8248269359270731
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9924172693403462
+    },
+    "diversity": {
+      "disagreement": 0.09935897435897435,
+      "q_statistic": 0.983803382295499,
+      "kl_divergence": 0.0681515485048294,
+      "double_fault": 0.05196886446886447,
+      "cka": 0.8470279091880435
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9937541091387245
+    },
+    "diversity": {
+      "disagreement": 0.1201923076923077,
+      "q_statistic": 0.9768734646038675,
+      "kl_divergence": 0.08934720605611801,
+      "double_fault": 0.04792429792429792,
+      "cka": 0.8510867896534148
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9358974358974359,
+      "f1_macro": 0.9290384943424119,
+      "precision_macro": 0.9518882319282853,
+      "recall_macro": 0.9153846153846155,
+      "auc_roc": 0.993891080429542
+    },
+    "diversity": {
+      "disagreement": 0.10096153846153846,
+      "q_statistic": 0.9830837900624577,
+      "kl_divergence": 0.07208135724067688,
+      "double_fault": 0.0492979242979243,
+      "cka": 0.8815319112368992
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9278846153846154,
+      "f1_macro": 0.9197198198842114,
+      "precision_macro": 0.9465738848651197,
+      "recall_macro": 0.9047008547008547,
+      "auc_roc": 0.9939075169844401
+    },
+    "diversity": {
+      "disagreement": 0.11698717948717949,
+      "q_statistic": 0.976818012950398,
+      "kl_divergence": 0.07567642629146576,
+      "double_fault": 0.05143467643467643,
+      "cka": 0.8366222580273946
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.994707429322814
+    },
+    "diversity": {
+      "disagreement": 0.11217948717948718,
+      "q_statistic": 0.9809801976012206,
+      "kl_divergence": 0.07064677774906158,
+      "double_fault": 0.04952686202686203,
+      "cka": 0.8839123107138134
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9916392724085031
+    },
+    "diversity": {
+      "disagreement": 0.11057692307692307,
+      "q_statistic": 0.9802428655199323,
+      "kl_divergence": 0.0861886739730835,
+      "double_fault": 0.05624236874236875,
+      "cka": 0.8562787913140797
+    },
+    "n_models": 7,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 7,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9940499671268903
+    },
+    "diversity": {
+      "disagreement": 0.1282051282051282,
+      "q_statistic": 0.977001497700049,
+      "kl_divergence": 0.09115476161241531,
+      "double_fault": 0.048592032967032975,
+      "cka": 0.8399432344096047
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9931733508656586
+    },
+    "diversity": {
+      "disagreement": 0.1233974358974359,
+      "q_statistic": 0.9796603851116682,
+      "kl_divergence": 0.07707561552524567,
+      "double_fault": 0.0527129120879121,
+      "cka": 0.8272453567811421
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9326923076923077,
+      "f1_macro": 0.9253248233416913,
+      "precision_macro": 0.94974826180772,
+      "recall_macro": 0.9111111111111111,
+      "auc_roc": 0.9920118343195267
+    },
+    "diversity": {
+      "disagreement": 0.11057692307692307,
+      "q_statistic": 0.9841081259833074,
+      "kl_divergence": 0.0708727017045021,
+      "double_fault": 0.054315476190476206,
+      "cka": 0.8612859802586692
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9948937102783257
+    },
+    "diversity": {
+      "disagreement": 0.11217948717948718,
+      "q_statistic": 0.9837613860876638,
+      "kl_divergence": 0.06598230451345444,
+      "double_fault": 0.053399725274725265,
+      "cka": 0.8938706070184708
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9954963839579225
+    },
+    "diversity": {
+      "disagreement": 0.12980769230769232,
+      "q_statistic": 0.9737796059487971,
+      "kl_divergence": 0.0930696353316307,
+      "double_fault": 0.04613095238095239,
+      "cka": 0.8626109340361187
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.994817006355468
+    },
+    "diversity": {
+      "disagreement": 0.09455128205128205,
+      "q_statistic": 0.9881949105102235,
+      "kl_divergence": 0.060700420290231705,
+      "double_fault": 0.052655677655677656,
+      "cka": 0.8750626551253455
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9278846153846154,
+      "f1_macro": 0.9197198198842114,
+      "precision_macro": 0.9465738848651197,
+      "recall_macro": 0.9047008547008547,
+      "auc_roc": 0.9944115713346482
+    },
+    "diversity": {
+      "disagreement": 0.10416666666666667,
+      "q_statistic": 0.9846054129484517,
+      "kl_divergence": 0.05978361517190933,
+      "double_fault": 0.052598443223443224,
+      "cka": 0.8863326779433659
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9933158010081088
+    },
+    "diversity": {
+      "disagreement": 0.08012820512820513,
+      "q_statistic": 0.9920431597197749,
+      "kl_divergence": 0.052937932312488556,
+      "double_fault": 0.057291666666666664,
+      "cka": 0.8847566310848508
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.995123822046899
+    },
+    "diversity": {
+      "disagreement": 0.12179487179487179,
+      "q_statistic": 0.9796946175695392,
+      "kl_divergence": 0.0800330862402916,
+      "double_fault": 0.05099587912087912,
+      "cka": 0.8908988428967339
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.994017094017094
+    },
+    "diversity": {
+      "disagreement": 0.1346153846153846,
+      "q_statistic": 0.9753774588684881,
+      "kl_divergence": 0.09352879971265793,
+      "double_fault": 0.049393315018315016,
+      "cka": 0.8564339407852718
+    },
+    "n_models": 8,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 8,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9936061801446416
+    },
+    "diversity": {
+      "disagreement": 0.1330128205128205,
+      "q_statistic": 0.9790880151661197,
+      "kl_divergence": 0.09478947520256042,
+      "double_fault": 0.04972400284900285,
+      "cka": 0.8547571417358186
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9358974358974359,
+      "f1_macro": 0.9290384943424119,
+      "precision_macro": 0.9518882319282853,
+      "recall_macro": 0.9153846153846155,
+      "auc_roc": 0.9942526846373001
+    },
+    "diversity": {
+      "disagreement": 0.10416666666666667,
+      "q_statistic": 0.9867448101394669,
+      "kl_divergence": 0.0664667934179306,
+      "double_fault": 0.049634971509971516,
+      "cka": 0.8616076873408424
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9934253780407627
+    },
+    "diversity": {
+      "disagreement": 0.1330128205128205,
+      "q_statistic": 0.9792712528184312,
+      "kl_divergence": 0.08432773500680923,
+      "double_fault": 0.05413105413105413,
+      "cka": 0.8527897348006567
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9326923076923077,
+      "f1_macro": 0.9253248233416913,
+      "precision_macro": 0.94974826180772,
+      "recall_macro": 0.9111111111111111,
+      "auc_roc": 0.9916392724085032
+    },
+    "diversity": {
+      "disagreement": 0.12980769230769232,
+      "q_statistic": 0.9828156596370429,
+      "kl_divergence": 0.08767876774072647,
+      "double_fault": 0.05497685185185185,
+      "cka": 0.8666999340057373
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9925925925925925
+    },
+    "diversity": {
+      "disagreement": 0.1266025641025641,
+      "q_statistic": 0.9804145438527423,
+      "kl_divergence": 0.08071241527795792,
+      "double_fault": 0.05092592592592593,
+      "cka": 0.8412581500079896
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9955730878807802
+    },
+    "diversity": {
+      "disagreement": 0.1282051282051282,
+      "q_statistic": 0.9824536516119067,
+      "kl_divergence": 0.08020418882369995,
+      "double_fault": 0.0515491452991453,
+      "cka": 0.878333267238405
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9278846153846154,
+      "f1_macro": 0.9197198198842114,
+      "precision_macro": 0.9465738848651197,
+      "recall_macro": 0.9047008547008547,
+      "auc_roc": 0.9919022572868726
+    },
+    "diversity": {
+      "disagreement": 0.10737179487179487,
+      "q_statistic": 0.9885801983281775,
+      "kl_divergence": 0.06156940013170242,
+      "double_fault": 0.058271011396011395,
+      "cka": 0.8788364181915919
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9931514354591279
+    },
+    "diversity": {
+      "disagreement": 0.11538461538461539,
+      "q_statistic": 0.9833350103221732,
+      "kl_divergence": 0.0736066997051239,
+      "double_fault": 0.053107193732193726,
+      "cka": 0.8394065168168809
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9946855139162831
+    },
+    "diversity": {
+      "disagreement": 0.1346153846153846,
+      "q_statistic": 0.9770916687655434,
+      "kl_divergence": 0.09367360919713974,
+      "double_fault": 0.051504629629629636,
+      "cka": 0.8622323373953501
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9944773175542406
+    },
+    "diversity": {
+      "disagreement": 0.125,
+      "q_statistic": 0.9806796764899656,
+      "kl_divergence": 0.07831481099128723,
+      "double_fault": 0.05399750712250713,
+      "cka": 0.8690656456682417
+    },
+    "n_models": 9,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 9,
+    "selection": "random",
+    "trial": 9
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.994017094017094
+    },
+    "diversity": {
+      "disagreement": 0.14743589743589744,
+      "q_statistic": 0.9760616262254044,
+      "kl_divergence": 0.09587347507476807,
+      "double_fault": 0.05195868945868945,
+      "cka": 0.8502382967207167
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 0
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9944554021477099
+    },
+    "diversity": {
+      "disagreement": 0.1201923076923077,
+      "q_statistic": 0.9823824488015638,
+      "kl_divergence": 0.07235591113567352,
+      "double_fault": 0.04843304843304844,
+      "cka": 0.8518518408139547
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 1
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9942362480824019
+    },
+    "diversity": {
+      "disagreement": 0.1330128205128205,
+      "q_statistic": 0.9808501113046508,
+      "kl_divergence": 0.08075247704982758,
+      "double_fault": 0.049679487179487176,
+      "cka": 0.8547795255978902
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 2
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9945211483673022
+    },
+    "diversity": {
+      "disagreement": 0.13942307692307693,
+      "q_statistic": 0.9823502847923925,
+      "kl_divergence": 0.08763430267572403,
+      "double_fault": 0.05423789173789173,
+      "cka": 0.8774407638443841
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 3
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9940499671268901
+    },
+    "diversity": {
+      "disagreement": 0.11858974358974358,
+      "q_statistic": 0.9846374705492492,
+      "kl_divergence": 0.06942745298147202,
+      "double_fault": 0.049643874643874646,
+      "cka": 0.8721682773696051
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 4
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.994849879465264
+    },
+    "diversity": {
+      "disagreement": 0.13942307692307693,
+      "q_statistic": 0.9805430274506486,
+      "kl_divergence": 0.08973076939582825,
+      "double_fault": 0.04814814814814815,
+      "cka": 0.8621587064531114
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 5
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9932062239754548
+    },
+    "diversity": {
+      "disagreement": 0.10897435897435898,
+      "q_statistic": 0.9872587568198818,
+      "kl_divergence": 0.06837889552116394,
+      "double_fault": 0.05480769230769231,
+      "cka": 0.8630777570936415
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 6
+  },
+  {
+    "performance": {
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "precision_macro": 0.9486854285130375,
+      "recall_macro": 0.908974358974359,
+      "auc_roc": 0.9941266710497481
+    },
+    "diversity": {
+      "disagreement": 0.1330128205128205,
+      "q_statistic": 0.9832147370083678,
+      "kl_divergence": 0.07735687494277954,
+      "double_fault": 0.05067663817663818,
+      "cka": 0.8641405410236782
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 7
+  },
+  {
+    "performance": {
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "precision_macro": 0.9508158508158508,
+      "recall_macro": 0.9132478632478633,
+      "auc_roc": 0.9943786982248521
+    },
+    "diversity": {
+      "disagreement": 0.1201923076923077,
+      "q_statistic": 0.9812992423308026,
+      "kl_divergence": 0.07218514382839203,
+      "double_fault": 0.04989316239316239,
+      "cka": 0.8612016042073568
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 8
+  },
+  {
+    "performance": {
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9215928172440971,
+      "precision_macro": 0.9476273148148148,
+      "recall_macro": 0.9068376068376068,
+      "auc_roc": 0.9940609248301555
+    },
+    "diversity": {
+      "disagreement": 0.14102564102564102,
+      "q_statistic": 0.9775216821083857,
+      "kl_divergence": 0.08547311276197433,
+      "double_fault": 0.04946581196581197,
+      "cka": 0.8392487658394707
+    },
+    "n_models": 10,
+    "method": "average",
+    "dataset": "pneumoniamnist",
+    "ensemble_size": 10,
+    "selection": "random",
+    "trial": 9
+  }
+]

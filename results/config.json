@@ -1,0 +1,79 @@
+{
+  "RUN_MODE": "full",
+  "DATASETS": [
+    "retinamnist",
+    "breastmnist",
+    "pneumoniamnist"
+  ],
+  "ARCHITECTURES": [
+    "resnet50",
+    "densenet121",
+    "efficientnet_b0",
+    "vit_b16"
+  ],
+  "TRAINING_VARIATIONS": {
+    "seed_var": {
+      "seed": 0,
+      "dropout": 0.0,
+      "aug": "standard",
+      "lr": 0.0001,
+      "optimizer": "adam"
+    },
+    "seed_var2": {
+      "seed": 7,
+      "dropout": 0.0,
+      "aug": "standard",
+      "lr": 0.0001,
+      "optimizer": "adam"
+    },
+    "seed_var3": {
+      "seed": 99,
+      "dropout": 0.0,
+      "aug": "standard",
+      "lr": 0.0001,
+      "optimizer": "adam"
+    },
+    "dropout_var": {
+      "seed": 42,
+      "dropout": 0.5,
+      "aug": "standard",
+      "lr": 0.0001,
+      "optimizer": "adam"
+    },
+    "aug_var": {
+      "seed": 42,
+      "dropout": 0.0,
+      "aug": "heavy",
+      "lr": 0.0001,
+      "optimizer": "adam"
+    },
+    "lr_var": {
+      "seed": 42,
+      "dropout": 0.0,
+      "aug": "standard",
+      "lr": 0.0005,
+      "optimizer": "adam"
+    },
+    "sgd_var": {
+      "seed": 42,
+      "dropout": 0.0,
+      "aug": "standard",
+      "lr": 0.001,
+      "optimizer": "sgd"
+    }
+  },
+  "ENSEMBLE_SIZES": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    10
+  ],
+  "EPOCHS": 20,
+  "EARLY_STOP_PATIENCE": 5,
+  "BATCH_SIZE": 64,
+  "IMG_SIZE": 224,
+  "NUM_WORKERS": 0,
+  "N_ENSEMBLE_TRIALS": 10
+}

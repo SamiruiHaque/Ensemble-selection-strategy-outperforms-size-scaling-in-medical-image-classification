@@ -1,0 +1,977 @@
+{
+  "table1_individual": [
+    {
+      "dataset": "retinamnist",
+      "model": "resnet50__seed_var",
+      "architecture": "resnet50",
+      "variation": "seed_var",
+      "accuracy": 0.625,
+      "f1_macro": 0.45633817114562464,
+      "auc_roc": 0.8627795756327462
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "resnet50__seed_var2",
+      "architecture": "resnet50",
+      "variation": "seed_var2",
+      "accuracy": 0.6375,
+      "f1_macro": 0.39128927973199334,
+      "auc_roc": 0.8538488292972198
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "resnet50__seed_var3",
+      "architecture": "resnet50",
+      "variation": "seed_var3",
+      "accuracy": 0.58,
+      "f1_macro": 0.339125612052107,
+      "auc_roc": 0.8482161580863858
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "resnet50__dropout_var",
+      "architecture": "resnet50",
+      "variation": "dropout_var",
+      "accuracy": 0.64,
+      "f1_macro": 0.4075751582018265,
+      "auc_roc": 0.855230360180208
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "resnet50__aug_var",
+      "architecture": "resnet50",
+      "variation": "aug_var",
+      "accuracy": 0.675,
+      "f1_macro": 0.4882354070660523,
+      "auc_roc": 0.8838742415376629
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "resnet50__lr_var",
+      "architecture": "resnet50",
+      "variation": "lr_var",
+      "accuracy": 0.6775,
+      "f1_macro": 0.4995374476779476,
+      "auc_roc": 0.8679838047349471
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "resnet50__sgd_var",
+      "architecture": "resnet50",
+      "variation": "sgd_var",
+      "accuracy": 0.6125,
+      "f1_macro": 0.4130178253654141,
+      "auc_roc": 0.852380895819475
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "densenet121__seed_var",
+      "architecture": "densenet121",
+      "variation": "seed_var",
+      "accuracy": 0.6475,
+      "f1_macro": 0.46249746525720886,
+      "auc_roc": 0.8738819354564482
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "densenet121__seed_var2",
+      "architecture": "densenet121",
+      "variation": "seed_var2",
+      "accuracy": 0.645,
+      "f1_macro": 0.4980290467321374,
+      "auc_roc": 0.8769228332131869
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "densenet121__seed_var3",
+      "architecture": "densenet121",
+      "variation": "seed_var3",
+      "accuracy": 0.66,
+      "f1_macro": 0.5473973193356858,
+      "auc_roc": 0.8808677431524803
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "densenet121__dropout_var",
+      "architecture": "densenet121",
+      "variation": "dropout_var",
+      "accuracy": 0.6675,
+      "f1_macro": 0.49420542991971567,
+      "auc_roc": 0.8787693019213101
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "densenet121__aug_var",
+      "architecture": "densenet121",
+      "variation": "aug_var",
+      "accuracy": 0.655,
+      "f1_macro": 0.5197754651924048,
+      "auc_roc": 0.8864425202905875
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "densenet121__lr_var",
+      "architecture": "densenet121",
+      "variation": "lr_var",
+      "accuracy": 0.6725,
+      "f1_macro": 0.49875113259444825,
+      "auc_roc": 0.8759728105648585
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "densenet121__sgd_var",
+      "architecture": "densenet121",
+      "variation": "sgd_var",
+      "accuracy": 0.67,
+      "f1_macro": 0.5139266647476,
+      "auc_roc": 0.8786560241359277
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "efficientnet_b0__seed_var",
+      "architecture": "efficientnet_b0",
+      "variation": "seed_var",
+      "accuracy": 0.6375,
+      "f1_macro": 0.42666666666666664,
+      "auc_roc": 0.864697086946412
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "efficientnet_b0__seed_var2",
+      "architecture": "efficientnet_b0",
+      "variation": "seed_var2",
+      "accuracy": 0.6525,
+      "f1_macro": 0.51750078935695,
+      "auc_roc": 0.8550298023193145
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "efficientnet_b0__seed_var3",
+      "architecture": "efficientnet_b0",
+      "variation": "seed_var3",
+      "accuracy": 0.62,
+      "f1_macro": 0.4102254997203332,
+      "auc_roc": 0.8526099275188072
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "efficientnet_b0__dropout_var",
+      "architecture": "efficientnet_b0",
+      "variation": "dropout_var",
+      "accuracy": 0.61,
+      "f1_macro": 0.44464692001157646,
+      "auc_roc": 0.8412518381053363
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "efficientnet_b0__aug_var",
+      "architecture": "efficientnet_b0",
+      "variation": "aug_var",
+      "accuracy": 0.64,
+      "f1_macro": 0.4898588053185019,
+      "auc_roc": 0.868950011010293
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "efficientnet_b0__lr_var",
+      "architecture": "efficientnet_b0",
+      "variation": "lr_var",
+      "accuracy": 0.625,
+      "f1_macro": 0.48583728553760847,
+      "auc_roc": 0.8460433963384322
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "efficientnet_b0__sgd_var",
+      "architecture": "efficientnet_b0",
+      "variation": "sgd_var",
+      "accuracy": 0.6,
+      "f1_macro": 0.3764733568414115,
+      "auc_roc": 0.8138283313336709
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "vit_b16__seed_var",
+      "architecture": "vit_b16",
+      "variation": "seed_var",
+      "accuracy": 0.5025,
+      "f1_macro": 0.2985817745246117,
+      "auc_roc": 0.7251069562749564
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "vit_b16__seed_var2",
+      "architecture": "vit_b16",
+      "variation": "seed_var2",
+      "accuracy": 0.5025,
+      "f1_macro": 0.2999772964449635,
+      "auc_roc": 0.7395189505396778
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "vit_b16__seed_var3",
+      "architecture": "vit_b16",
+      "variation": "seed_var3",
+      "accuracy": 0.5175,
+      "f1_macro": 0.341064869613243,
+      "auc_roc": 0.7558051880710037
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "vit_b16__dropout_var",
+      "architecture": "vit_b16",
+      "variation": "dropout_var",
+      "accuracy": 0.5925,
+      "f1_macro": 0.39960611342609925,
+      "auc_roc": 0.8295095885892538
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "vit_b16__aug_var",
+      "architecture": "vit_b16",
+      "variation": "aug_var",
+      "accuracy": 0.55,
+      "f1_macro": 0.326280595826746,
+      "auc_roc": 0.7711670901203898
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "vit_b16__lr_var",
+      "architecture": "vit_b16",
+      "variation": "lr_var",
+      "accuracy": 0.4925,
+      "f1_macro": 0.27505409288058946,
+      "auc_roc": 0.7093272415683288
+    },
+    {
+      "dataset": "retinamnist",
+      "model": "vit_b16__sgd_var",
+      "architecture": "vit_b16",
+      "variation": "sgd_var",
+      "accuracy": 0.635,
+      "f1_macro": 0.4546339930505202,
+      "auc_roc": 0.8590578486947162
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "resnet50__seed_var",
+      "architecture": "resnet50",
+      "variation": "seed_var",
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8608385370205174,
+      "auc_roc": 0.9250208855472013
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "resnet50__seed_var2",
+      "architecture": "resnet50",
+      "variation": "seed_var2",
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8803418803418803,
+      "auc_roc": 0.9469507101086049
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "resnet50__seed_var3",
+      "architecture": "resnet50",
+      "variation": "seed_var3",
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8632478632478633,
+      "auc_roc": 0.927109440267335
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "resnet50__dropout_var",
+      "architecture": "resnet50",
+      "variation": "dropout_var",
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8555555555555556,
+      "auc_roc": 0.919172932330827
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "resnet50__aug_var",
+      "architecture": "resnet50",
+      "variation": "aug_var",
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8487068965517242,
+      "auc_roc": 0.9097744360902256
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "resnet50__lr_var",
+      "architecture": "resnet50",
+      "variation": "lr_var",
+      "accuracy": 0.8653846153846154,
+      "f1_macro": 0.8189555125725339,
+      "auc_roc": 0.8751044277360067
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "resnet50__sgd_var",
+      "architecture": "resnet50",
+      "variation": "sgd_var",
+      "accuracy": 0.8653846153846154,
+      "f1_macro": 0.8122313291683384,
+      "auc_roc": 0.9035087719298246
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "densenet121__seed_var",
+      "architecture": "densenet121",
+      "variation": "seed_var",
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8434433541480821,
+      "auc_roc": 0.9028822055137844
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "densenet121__seed_var2",
+      "architecture": "densenet121",
+      "variation": "seed_var2",
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8534401768444322,
+      "auc_roc": 0.8993316624895572
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "densenet121__seed_var3",
+      "architecture": "densenet121",
+      "variation": "seed_var3",
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8534401768444322,
+      "auc_roc": 0.9218880534670009
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "densenet121__dropout_var",
+      "architecture": "densenet121",
+      "variation": "dropout_var",
+      "accuracy": 0.8653846153846154,
+      "f1_macro": 0.8085442113260475,
+      "auc_roc": 0.9189640768588136
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "densenet121__aug_var",
+      "architecture": "densenet121",
+      "variation": "aug_var",
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8534401768444322,
+      "auc_roc": 0.9392230576441103
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "densenet121__lr_var",
+      "architecture": "densenet121",
+      "variation": "lr_var",
+      "accuracy": 0.9102564102564102,
+      "f1_macro": 0.8803418803418803,
+      "auc_roc": 0.9653299916457811
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "densenet121__sgd_var",
+      "architecture": "densenet121",
+      "variation": "sgd_var",
+      "accuracy": 0.8653846153846154,
+      "f1_macro": 0.8046162104133119,
+      "auc_roc": 0.8725981620718463
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "efficientnet_b0__seed_var",
+      "architecture": "efficientnet_b0",
+      "variation": "seed_var",
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8655172413793104,
+      "auc_roc": 0.9440267335004178
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "efficientnet_b0__seed_var2",
+      "architecture": "efficientnet_b0",
+      "variation": "seed_var2",
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.850801687763713,
+      "auc_roc": 0.9360902255639099
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "efficientnet_b0__seed_var3",
+      "architecture": "efficientnet_b0",
+      "variation": "seed_var3",
+      "accuracy": 0.8653846153846154,
+      "f1_macro": 0.8249158249158248,
+      "auc_roc": 0.927109440267335
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "efficientnet_b0__dropout_var",
+      "architecture": "efficientnet_b0",
+      "variation": "dropout_var",
+      "accuracy": 0.8910256410256411,
+      "f1_macro": 0.8559243765958602,
+      "auc_roc": 0.9492481203007519
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "efficientnet_b0__aug_var",
+      "architecture": "efficientnet_b0",
+      "variation": "aug_var",
+      "accuracy": 0.8717948717948718,
+      "f1_macro": 0.8260481712756467,
+      "auc_roc": 0.9093567251461988
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "efficientnet_b0__lr_var",
+      "architecture": "efficientnet_b0",
+      "variation": "lr_var",
+      "accuracy": 0.8974358974358975,
+      "f1_macro": 0.8655172413793104,
+      "auc_roc": 0.9509189640768588
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "efficientnet_b0__sgd_var",
+      "architecture": "efficientnet_b0",
+      "variation": "sgd_var",
+      "accuracy": 0.8141025641025641,
+      "f1_macro": 0.7045261576644243,
+      "auc_roc": 0.8381370091896408
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "vit_b16__seed_var",
+      "architecture": "vit_b16",
+      "variation": "seed_var",
+      "accuracy": 0.8653846153846154,
+      "f1_macro": 0.8085442113260475,
+      "auc_roc": 0.8876357560568087
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "vit_b16__seed_var2",
+      "architecture": "vit_b16",
+      "variation": "seed_var2",
+      "accuracy": 0.8397435897435898,
+      "f1_macro": 0.757085020242915,
+      "auc_roc": 0.8448203842940685
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "vit_b16__seed_var3",
+      "architecture": "vit_b16",
+      "variation": "seed_var3",
+      "accuracy": 0.7692307692307693,
+      "f1_macro": 0.6082589285714286,
+      "auc_roc": 0.8339598997493735
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "vit_b16__dropout_var",
+      "architecture": "vit_b16",
+      "variation": "dropout_var",
+      "accuracy": 0.8076923076923077,
+      "f1_macro": 0.6904761904761905,
+      "auc_roc": 0.8147451963241438
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "vit_b16__aug_var",
+      "architecture": "vit_b16",
+      "variation": "aug_var",
+      "accuracy": 0.7884615384615384,
+      "f1_macro": 0.6357976653696498,
+      "auc_roc": 0.8116123642439431
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "vit_b16__lr_var",
+      "architecture": "vit_b16",
+      "variation": "lr_var",
+      "accuracy": 0.7756410256410257,
+      "f1_macro": 0.6243550051599587,
+      "auc_roc": 0.7466583124477862
+    },
+    {
+      "dataset": "breastmnist",
+      "model": "vit_b16__sgd_var",
+      "architecture": "vit_b16",
+      "variation": "sgd_var",
+      "accuracy": 0.8846153846153846,
+      "f1_macro": 0.8405632523279583,
+      "auc_roc": 0.9365079365079365
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "resnet50__seed_var",
+      "architecture": "resnet50",
+      "variation": "seed_var",
+      "accuracy": 0.907051282051282,
+      "f1_macro": 0.8949226552701259,
+      "auc_roc": 0.9880341880341881
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "resnet50__seed_var2",
+      "architecture": "resnet50",
+      "variation": "seed_var2",
+      "accuracy": 0.9214743589743589,
+      "f1_macro": 0.9119737671692323,
+      "auc_roc": 0.9858809993425377
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "resnet50__seed_var3",
+      "architecture": "resnet50",
+      "variation": "seed_var3",
+      "accuracy": 0.9407051282051282,
+      "f1_macro": 0.9347160368155405,
+      "auc_roc": 0.9919460880999342
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "resnet50__dropout_var",
+      "architecture": "resnet50",
+      "variation": "dropout_var",
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "auc_roc": 0.9930528161297392
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "resnet50__aug_var",
+      "architecture": "resnet50",
+      "variation": "aug_var",
+      "accuracy": 0.9487179487179487,
+      "f1_macro": 0.9437172332149502,
+      "auc_roc": 0.9914201183431953
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "resnet50__lr_var",
+      "architecture": "resnet50",
+      "variation": "lr_var",
+      "accuracy": 0.9214743589743589,
+      "f1_macro": 0.9123834085536213,
+      "auc_roc": 0.9865932500547886
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "resnet50__sgd_var",
+      "architecture": "resnet50",
+      "variation": "sgd_var",
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9182129017551858,
+      "auc_roc": 0.986330265176419
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "densenet121__seed_var",
+      "architecture": "densenet121",
+      "variation": "seed_var",
+      "accuracy": 0.9182692307692307,
+      "f1_macro": 0.908380859706752,
+      "auc_roc": 0.985207100591716
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "densenet121__seed_var2",
+      "architecture": "densenet121",
+      "variation": "seed_var2",
+      "accuracy": 0.9294871794871795,
+      "f1_macro": 0.9217688625484386,
+      "auc_roc": 0.9882971729125575
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "densenet121__seed_var3",
+      "architecture": "densenet121",
+      "variation": "seed_var3",
+      "accuracy": 0.9182692307692307,
+      "f1_macro": 0.908380859706752,
+      "auc_roc": 0.9903791365329827
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "densenet121__dropout_var",
+      "architecture": "densenet121",
+      "variation": "dropout_var",
+      "accuracy": 0.9342948717948718,
+      "f1_macro": 0.9271839271839272,
+      "auc_roc": 0.9937212360289284
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "densenet121__aug_var",
+      "architecture": "densenet121",
+      "variation": "aug_var",
+      "accuracy": 0.9535256410256411,
+      "f1_macro": 0.9492562006645822,
+      "auc_roc": 0.9936116589962743
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "densenet121__lr_var",
+      "architecture": "densenet121",
+      "variation": "lr_var",
+      "accuracy": 0.9455128205128205,
+      "f1_macro": 0.9400732137207937,
+      "auc_roc": 0.9896011396011397
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "densenet121__sgd_var",
+      "architecture": "densenet121",
+      "variation": "sgd_var",
+      "accuracy": 0.9246794871794872,
+      "f1_macro": 0.9159595959595959,
+      "auc_roc": 0.991677624369932
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "efficientnet_b0__seed_var",
+      "architecture": "efficientnet_b0",
+      "variation": "seed_var",
+      "accuracy": 0.9230769230769231,
+      "f1_macro": 0.9140722720126688,
+      "auc_roc": 0.986894586894587
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "efficientnet_b0__seed_var2",
+      "architecture": "efficientnet_b0",
+      "variation": "seed_var2",
+      "accuracy": 0.9166666666666666,
+      "f1_macro": 0.9064737418573816,
+      "auc_roc": 0.9877383300460223
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "efficientnet_b0__seed_var3",
+      "architecture": "efficientnet_b0",
+      "variation": "seed_var3",
+      "accuracy": 0.9038461538461539,
+      "f1_macro": 0.8910297456196519,
+      "auc_roc": 0.9748411133026518
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "efficientnet_b0__dropout_var",
+      "architecture": "efficientnet_b0",
+      "variation": "dropout_var",
+      "accuracy": 0.8958333333333334,
+      "f1_macro": 0.8808933002481389,
+      "auc_roc": 0.9860618014464169
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "efficientnet_b0__aug_var",
+      "architecture": "efficientnet_b0",
+      "variation": "aug_var",
+      "accuracy": 0.9487179487179487,
+      "f1_macro": 0.9437172332149502,
+      "auc_roc": 0.9949375410913872
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "efficientnet_b0__lr_var",
+      "architecture": "efficientnet_b0",
+      "variation": "lr_var",
+      "accuracy": 0.9358974358974359,
+      "f1_macro": 0.9290384943424119,
+      "auc_roc": 0.9899243918474687
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "efficientnet_b0__sgd_var",
+      "architecture": "efficientnet_b0",
+      "variation": "sgd_var",
+      "accuracy": 0.9214743589743589,
+      "f1_macro": 0.9127812943032287,
+      "auc_roc": 0.9872452333990795
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "vit_b16__seed_var",
+      "architecture": "vit_b16",
+      "variation": "seed_var",
+      "accuracy": 0.9423076923076923,
+      "f1_macro": 0.9366818873668189,
+      "auc_roc": 0.9900723208415516
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "vit_b16__seed_var2",
+      "architecture": "vit_b16",
+      "variation": "seed_var2",
+      "accuracy": 0.9246794871794872,
+      "f1_macro": 0.9159595959595959,
+      "auc_roc": 0.9886916502301117
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "vit_b16__seed_var3",
+      "architecture": "vit_b16",
+      "variation": "seed_var3",
+      "accuracy": 0.9310897435897436,
+      "f1_macro": 0.9234611358171192,
+      "auc_roc": 0.9927679158448389
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "vit_b16__dropout_var",
+      "architecture": "vit_b16",
+      "variation": "dropout_var",
+      "accuracy": 0.9246794871794872,
+      "f1_macro": 0.9159595959595959,
+      "auc_roc": 0.9925378040762656
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "vit_b16__aug_var",
+      "architecture": "vit_b16",
+      "variation": "aug_var",
+      "accuracy": 0.9214743589743589,
+      "f1_macro": 0.9121800745044762,
+      "auc_roc": 0.9924391847468771
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "vit_b16__lr_var",
+      "architecture": "vit_b16",
+      "variation": "lr_var",
+      "accuracy": 0.8685897435897436,
+      "f1_macro": 0.8479297186129174,
+      "auc_roc": 0.967203594126671
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "model": "vit_b16__sgd_var",
+      "architecture": "vit_b16",
+      "variation": "sgd_var",
+      "accuracy": 0.9262820512820513,
+      "f1_macro": 0.9178420956219088,
+      "auc_roc": 0.9873000219154066
+    }
+  ],
+  "table2_saturation": [
+    {
+      "dataset": "retinamnist",
+      "ensemble_size": 1,
+      "accuracy_mean": 0.64575,
+      "accuracy_std": 0.02525000000000001
+    },
+    {
+      "dataset": "retinamnist",
+      "ensemble_size": 2,
+      "accuracy_mean": 0.6639999999999999,
+      "accuracy_std": 0.021307275752662534
+    },
+    {
+      "dataset": "retinamnist",
+      "ensemble_size": 3,
+      "accuracy_mean": 0.6622499999999999,
+      "accuracy_std": 0.010090218035305297
+    },
+    {
+      "dataset": "retinamnist",
+      "ensemble_size": 5,
+      "accuracy_mean": 0.6642499999999999,
+      "accuracy_std": 0.00962094070244694
+    },
+    {
+      "dataset": "retinamnist",
+      "ensemble_size": 7,
+      "accuracy_mean": 0.6645,
+      "accuracy_std": 0.010356157588603995
+    },
+    {
+      "dataset": "retinamnist",
+      "ensemble_size": 10,
+      "accuracy_mean": 0.6719999999999999,
+      "accuracy_std": 0.01166190378969062
+    },
+    {
+      "dataset": "breastmnist",
+      "ensemble_size": 1,
+      "accuracy_mean": 0.8839743589743592,
+      "accuracy_std": 0.024901185384044924
+    },
+    {
+      "dataset": "breastmnist",
+      "ensemble_size": 2,
+      "accuracy_mean": 0.8987179487179487,
+      "accuracy_std": 0.013385008344757117
+    },
+    {
+      "dataset": "breastmnist",
+      "ensemble_size": 3,
+      "accuracy_mean": 0.9025641025641026,
+      "accuracy_std": 0.016166051555023687
+    },
+    {
+      "dataset": "breastmnist",
+      "ensemble_size": 5,
+      "accuracy_mean": 0.8993589743589745,
+      "accuracy_std": 0.009088106973562694
+    },
+    {
+      "dataset": "breastmnist",
+      "ensemble_size": 7,
+      "accuracy_mean": 0.8961538461538462,
+      "accuracy_std": 0.008504166129116402
+    },
+    {
+      "dataset": "breastmnist",
+      "ensemble_size": 10,
+      "accuracy_mean": 0.9012820512820513,
+      "accuracy_std": 0.007138159439525643
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "ensemble_size": 1,
+      "accuracy_mean": 0.9274038461538462,
+      "accuracy_std": 0.011150207555640364
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "ensemble_size": 2,
+      "accuracy_mean": 0.9318910256410255,
+      "accuracy_std": 0.013715739397935666
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "ensemble_size": 3,
+      "accuracy_mean": 0.9325320512820514,
+      "accuracy_std": 0.004145037550120999
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "ensemble_size": 5,
+      "accuracy_mean": 0.9306089743589745,
+      "accuracy_std": 0.004810362506347302
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "ensemble_size": 7,
+      "accuracy_mean": 0.9307692307692308,
+      "accuracy_std": 0.003710204135509674
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "ensemble_size": 10,
+      "accuracy_mean": 0.9323717948717949,
+      "accuracy_std": 0.002001601922563582
+    }
+  ],
+  "table3_diversity_source": [
+    {
+      "dataset": "retinamnist",
+      "diversity_type": "training_only",
+      "ensemble_size": 2,
+      "accuracy_mean": 0.6326875,
+      "accuracy_std": 0.04773752291175149
+    },
+    {
+      "dataset": "retinamnist",
+      "diversity_type": "training_only",
+      "ensemble_size": 3,
+      "accuracy_mean": 0.634625,
+      "accuracy_std": 0.040779705430520216
+    },
+    {
+      "dataset": "retinamnist",
+      "diversity_type": "training_only",
+      "ensemble_size": 5,
+      "accuracy_mean": 0.6414375,
+      "accuracy_std": 0.03557512956757854
+    },
+    {
+      "dataset": "retinamnist",
+      "diversity_type": "architecture",
+      "ensemble_size": 2,
+      "accuracy_mean": 0.6587500000000001,
+      "accuracy_std": 0.015421170513291137
+    },
+    {
+      "dataset": "retinamnist",
+      "diversity_type": "architecture",
+      "ensemble_size": 3,
+      "accuracy_mean": 0.6619999999999999,
+      "accuracy_std": 0.021412613105363847
+    },
+    {
+      "dataset": "breastmnist",
+      "diversity_type": "training_only",
+      "ensemble_size": 2,
+      "accuracy_mean": 0.8753205128205128,
+      "accuracy_std": 0.03127094958533305
+    },
+    {
+      "dataset": "breastmnist",
+      "diversity_type": "training_only",
+      "ensemble_size": 3,
+      "accuracy_mean": 0.8815705128205128,
+      "accuracy_std": 0.030202700454216906
+    },
+    {
+      "dataset": "breastmnist",
+      "diversity_type": "training_only",
+      "ensemble_size": 5,
+      "accuracy_mean": 0.883173076923077,
+      "accuracy_std": 0.02857736235872698
+    },
+    {
+      "dataset": "breastmnist",
+      "diversity_type": "architecture",
+      "ensemble_size": 2,
+      "accuracy_mean": 0.8967948717948719,
+      "accuracy_std": 0.011268202455927525
+    },
+    {
+      "dataset": "breastmnist",
+      "diversity_type": "architecture",
+      "ensemble_size": 3,
+      "accuracy_mean": 0.9038461538461539,
+      "accuracy_std": 0.007584717670640507
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "diversity_type": "training_only",
+      "ensemble_size": 2,
+      "accuracy_mean": 0.9284054487179485,
+      "accuracy_std": 0.010375829097002194
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "diversity_type": "training_only",
+      "ensemble_size": 3,
+      "accuracy_mean": 0.9285657051282052,
+      "accuracy_std": 0.0076930379928436664
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "diversity_type": "training_only",
+      "ensemble_size": 5,
+      "accuracy_mean": 0.9303685897435898,
+      "accuracy_std": 0.0057664478686929805
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "diversity_type": "architecture",
+      "ensemble_size": 2,
+      "accuracy_mean": 0.9317307692307691,
+      "accuracy_std": 0.006654019067957267
+    },
+    {
+      "dataset": "pneumoniamnist",
+      "diversity_type": "architecture",
+      "ensemble_size": 3,
+      "accuracy_mean": 0.9310897435897436,
+      "accuracy_std": 0.008951435925492909
+    }
+  ]
+}
