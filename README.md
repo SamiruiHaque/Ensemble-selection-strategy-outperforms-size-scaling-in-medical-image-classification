@@ -1,0 +1,1 @@
+# Ensemble-selection-strategy-outperforms-size-scaling-in-medical-image-classification
